@@ -31,12 +31,19 @@
 * /update
 
 ***
-Hallo
+
 POST  **/setsystem**
+
 Description: Sets system parameters
+
 Request Authentication: yes 
+
 Send value (in the POST request body): JSON system object (see /settings)
+
 Return value: (text/plain) true/false
+
 Example: 
+
 `{"ap":"NANO-AP","host":"NANO-82e0b3","language":"de","unit":"C","hwalarm":false,"fastmode":false,"autoupd":true,"hwversion":"V1"}`
+
 Remarks: Send the whole JSON system object with all keys or selected keys.
