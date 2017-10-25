@@ -2,7 +2,7 @@
 
 **Get data requests:**
 
-* /data
+* [[/data|data]]
 * /settings
 * /info
 * /networklist
@@ -31,39 +31,255 @@
 * /update
 
 ***
+GET  **[[/data|data]]**
+
+>Description: Returns dynamic data.
+>
+>Return value: JSON object with nested objects/array system, channel and pitmaster.
+>
+>system: (JSON object)
+>+ time: _(long)_ unix utc timestamp
+>+ soc: _(int)_ state of charge in %
+>+ charge: _(boolean)_ battery charging
+>+ rssi: _(int)_ wifi strength in dBm
+>+ unit: _(char)_ temperature unit C or F
+>
+>channel: (JSON array with nested JSON objects)
+>+ number: _(int)_ number of channel
+>+ name: _(String)_ name of channel
+>+ typ: _(int)_ probe typ id from /settings sensors array
+>+ temp: _(float)_ temperature
+>+ min: _(float)_ minimum temperature alarm 
+>+ max: _(float)_ maximum temperature alarm
+>+ alarm: _(boolean)_ enable/disable alarm
+>+ color: _(String)_ channel color hex
+>
+>pitmaster:
+>+ channel: _(int)_ channel number
+>+ pid: _(int)_ pid profile id from /settings pid array
+>+ value: _(int)_ pitmaster value in %
+>+ set: _(float)_ set temperatur
+>+ typ: _(String)_ pitmaster state off / manual / auto / autotune
+>
+>Example: 
+
+`{"system":{"time":"1508849803","soc":43,"charge":false,"rssi":-62,"unit":"C"},"channel":[{"number":1,"name":"Kanal 1","typ":8,"temp":19.90,"min":10.00,"max":25.00,"alarm":false,"color":"#0C4C88"},{"number":2,"name":"Kanal 2","typ":0,"temp":999.00,"min":10.00,"max":35.00,"alarm":false,"color":"#22B14C"}],"pitmaster":{"channel":1,"pid":0,"value":0,"set":20.80,"typ":"off"}}`
+
+
+***
+GET  **/settings**
+
+>Description: Returns static data.
+>
+>Return value: JSON object with nested objects system, sensors, pid, aktor, iot, hardware and notification.
+>
+>system:
+>+time:
+>+ap:
+>+host:
+>+language:
+>+unit:
+>+hwalarm:
+>+fastmode:
+>+version:
+>+getupdate:
+>+autoupd:
+>+hwversion:
+>
+>sensors:
+>
+>pid:
+>+name
+>+id
+>+aktor
+>+Kp
+>+Ki
+>+Kd
+>+Kp_a
+>+Ki_a
+>+Kd_a
+>+DCmmin:
+>+DCmmax:
+>
+>iot:
+>
+>hardware:
+>
+>notification:
+
+
+***
+
+GET  /info
+
+
+***
+
+GET  /networklist
+
+
+***
 
 POST  **/setsystem**
 
-Description: Sets system parameters
-
-Request Authentication: yes 
-
-Send value (in the POST request body): JSON system object (see **/settings**)
-
-Return value: _(text/plain)_ true/false
-
-Example: 
+>Description: Sets system parameters.
+>
+>Request Authentication: yes 
+>
+>Send value (in the POST request body): JSON system object (see **/settings**)
+>
+>Return value: _(text/plain)_ true/false 
+>
+>Remarks: Send the whole JSON system object with all keys or selected keys.
+>
+>Example:
 
 `{"ap":"NANO-AP","host":"NANO-82e0b3","language":"de","unit":"C","hwalarm":false,"fastmode":false,"autoupd":true,"hwversion":"V1"}`
 
-Remarks: Send the whole JSON system object with all keys or selected keys.
 
 ***
 
 POST  **/setchannels**
 
 >Description: Sets channel parameters.
-
+>
 >Request Authentication: yes 
-
+>
 >Arguments (in the POST request body): JSON nested channel object (see **/data**)
-
->Return value: (text/plain) true/false
-
+>
+>Return value: _(text/plain)_ true/false
+>
 >Remarks: Send only one nested JSON object from the JSON channel array. Send the whole nested JSON object with all keys or selected keys.
-
-Example: 
+>
+>Example: 
 
 `{"number":1,"name":"Kanal 1","typ":0,"temp":24.50,"min":10.00,"max":35.00,"alarm":false,"color":"#0C4C88"}`
+
+
+***
+
+POST  **/setpitmaster**
+
+>Description: Sets pitmaster parameters.
+>
+>Request Authentication: yes 
+>
+>Arguments (in the POST request body): JSON pitmaster object (see **/data**)
+>
+>Return value: _(text/plain)_ true/false
+>
+>Remarks: Send only the whole JSON pitmaster object, otherwise it fails. 
+>
+>Example: 
+
+`{"channel":1,"pid":0,"value":0,"set":50.00,"typ":"off"}`
+
+
+***
+
+POST  **/setpid**
+
+>Description: Sets pid parameters.
+>
+>Request Authentication: yes 
+>
+>Arguments (in the POST request body): JSON pid array with nested objects (see **/settings**)
+>
+>Return value: _(text/plain)_ true/false
+>
+>Remarks: Send one or more nested JSON objects in the JSON pid array.
+>
+>Example: 
+
+`[{"name":"SSR SousVide","id":0,"aktor":0,"Kp":165.00,"Ki":0.59,"Kd":1000.00,"Kp_a":100.00,"Ki_a":0.08,"Kd_a":5.00,"DCmmin":0,"DCmmax":100}]`
+
+
+***
+
+POST  **/setIoT**
+
+>Description: Sets IoT parameters.
+>
+>Request Authentication: yes 
+>
+>Arguments (in the POST request body): JSON IoT object (see **/settings**)
+>
+>Return value: _(text/plain)_ true/false
+>
+>Remarks: Send the whole IoT object with all keys or selected keys.
+>
+>Example: 
+
+`{"TSwrite":"","TShttp":"","TSuser":"","TSchID":"","TSshow8":false,"TSint":30,"TSon":false,"PMQhost":"192.168.2.1","PMQport":1883,"PMQuser":"","PMQpass":"","PMQqos":0,"PMQon":false,"PMQint":30,"TGon":1,"TGtoken":"","TGid":"","CLon":false,"CLtoken":"84ce370d7a2118d8","CLint":30}`
+
+
+***
+
+POST  **/setnetwork**
+
+>Description: Starts WiFi connection test with sent network parameters (ssid, password).
+>
+>Request Authentication: yes 
+>
+>Arguments (in the POST request body): JSON object with keys ssid and password (see Example)
+>
+>Return value: _(text/plain)_ true/false
+>
+>Remarks: Sent parameters are only saved if Wifi connection could be established. Limit ssid to 32 characters and password to 63 characters. Possible password characters: &%_~!@#$^*()-+|={}[]:;<>?,./`Aa1234567890. Don’t use '\". 
+>
+>Example: 
+
+`{"ssid":"xxx","password":"xxx"}`
+
+
+***
+
+GET **/setDC**
+
+>Description: Starts DC limits test with sent min or max value.
+>
+>Request Authentication: yes 
+>
+>Arguments (added to url): 
+>* _(int)_ aktor, describes the used aktor as id from the JSON aktor object (see **/settings**)
+>* _(boolean)_ dc, describes whether min (false) or max (true) limit is to be tested
+>* _(int)_ val, describes the value to be tested from 0 to 100
+>
+>Return value: _(text/plain)_ true/false
+>
+>Example: 
+
+`/setDC?aktor=1&dc=0&val=100`
+
+
+***
+
+POST  **/setadmin**
+
+>Description: Change password for admin profil.
+>
+>Request Authentication: yes 
+>
+>Arguments (form-data): (char) wwwpassword, describes the new password
+>
+>Return value: _(text/plain)_ true/false 
+>
+>Remarks: For Request Authentication use old password.
+>
+>Example: 
+
+
+***
+
+POST  /configreset
+
+>Description: Resets configuration to default.
+>
+>Request Authentication: no 
+>
+>Arguments: no
+>
+>Return value: true/false 
+
 
 
