@@ -1,7 +1,6 @@
 ## HTTP
 
-Get data requests:
-***
+### Get data requests:
 
 * /data
 * /settings
@@ -29,3 +28,4 @@ Command requests:
 * /updatestatus
 * /update
 
+***
