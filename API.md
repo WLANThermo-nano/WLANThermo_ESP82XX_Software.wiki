@@ -1,6 +1,8 @@
 ## HTTP
 
 Get data requests:
+***
+
 * /data
 * /settings
 * /info
