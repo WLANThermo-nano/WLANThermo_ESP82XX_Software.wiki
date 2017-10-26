@@ -156,9 +156,9 @@
 >
 >Request Authentication: yes 
 >
->Arguments (in the POST request body): JSON system object (see **/settings**)
+>Arguments (in the POST request body): JSON system object (see [**/settings**](#settings))
 >
->**Used keys:**
+>**Used keys in JSON system object:**
 >+ ap: _(String: max. 13 character)_ AP name
 >+ host: _(String: max. 13 character)_ host name
 >+ language: _(String: ["DE"])_ system language
@@ -185,9 +185,9 @@
 >
 >Request Authentication: yes 
 >
->Arguments (in the POST request body): JSON nested channel object (see **/data**)
+>Arguments (in the POST request body): JSON nested channel object (see [**/data**](#data))
 >
->**Used keys:**
+>**Used keys in JSON channel object:**
 >+ number: _(int: [1, 8])_ channel id
 >+ name: _(String: max. 10 character)_ name of channel
 >+ typ: _(int:[[JSON sensors array](#probe)])_ probe typ id 
@@ -213,9 +213,9 @@
 >
 >Request Authentication: yes 
 >
->Arguments (in the POST request body): JSON pitmaster object (see **/data**)
+>Arguments (in the POST request body): JSON pitmaster object (see [**/data**](#data))
 >
->**Used keys:**
+>**Used keys in JSON pitmaster object:**
 >+ channel: _(int: [1, 8])_ channel number, only used for "auto" and "autotune"
 >+ pid: _(int: [[JSON pid array](#pid)])_ pid profile id  
 >+ value: _(int: [0, 100])_ pitmaster value in %, only used for "manual"
