@@ -93,17 +93,17 @@ GET  **/settings**
 >sensors:
 >
 >pid:
-> +name
-> +id
-> +aktor
-> +Kp
-> +Ki
-> +Kd
-> +Kp_a
-> +Ki_a
-> +Kd_a
-> +DCmmin:
-> +DCmmax:
+>+ name
+>+ id
+>+ aktor
+>+ Kp
+>+ Ki
+>+ Kd
+>+ Kp_a
+>+ Ki_a
+>+ Kd_a
+>+ DCmmin:
+>+ DCmmax:
 >
 >iot:
 >
