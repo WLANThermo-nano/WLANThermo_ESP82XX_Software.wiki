@@ -78,32 +78,32 @@ GET  **/settings**
 >Return value: JSON object with nested objects system, sensors, pid, aktor, iot, hardware and notification.
 >
 >system:
->+time:
->+ap:
->+host:
->+language:
->+unit:
->+hwalarm:
->+fastmode:
->+version:
->+getupdate:
->+autoupd:
->+hwversion:
+>+ time:
+>+ ap:
+>+ host:
+>+ language:
+>+ unit:
+>+ hwalarm:
+>+ fastmode:
+>+ version:
+>+ getupdate:
+>+ autoupd:
+>+ hwversion:
 >
 >sensors:
 >
 >pid:
->+name
->+id
->+aktor
->+Kp
->+Ki
->+Kd
->+Kp_a
->+Ki_a
->+Kd_a
->+DCmmin:
->+DCmmax:
+> +name
+> +id
+> +aktor
+> +Kp
+> +Ki
+> +Kd
+> +Kp_a
+> +Ki_a
+> +Kd_a
+> +DCmmin:
+> +DCmmax:
 >
 >iot:
 >
