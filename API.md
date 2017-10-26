@@ -161,12 +161,12 @@
 >**system**: _(JSON object)_
 >+ ap: _(String: max. 13 character)_ AP name
 >+ host: _(String: max. 13 character)_ host name
->+ language: _(String:["DE"])_ system language
->+ unit: _(char:["C", "F"])_ temperature unit
+>+ language: _(String: ["DE"])_ system language
+>+ unit: _(char: ["C", "F"])_ temperature unit
 >+ hwalarm: _(boolean)_ hardware alarm disabled/enabled
 >+ fastmode: _(boolean)_ hide OFF-channels on OLED disabled/enabled
 >+ autoupd: _(boolean)_ autosearch for updates disabled/enabled
->+ hwversion: _(String:[JSON hardware array](#hardware))_ hardware version 
+>+ hwversion: _(String: [JSON hardware array](#hardware))_ hardware version 
 >
 >Return value: _(text/plain)_ true/false 
 >
@@ -188,13 +188,13 @@
 >Arguments (in the POST request body): JSON nested channel object (see **/data**)
 >
 >**channel**: _(JSON array with nested JSON channel objects for each channel)_
->+ number: _(int:[1,8])_ channel id
+>+ number: _(int: [1, 8])_ channel id
 >+ name: _(String: max. 10 character)_ name of channel
 >+ typ: _(int:[[JSON sensors array](#probe)])_ probe typ id 
->+ min: _(float:[-30.0,999.9])_ minimum temperature alarm 
->+ max: _(float:[-30.0,999.9])_ maximum temperature alarm
+>+ min: _(float: [-30.0, 999.9])_ minimum temperature alarm 
+>+ max: _(float: [-30.0, 999.9])_ maximum temperature alarm
 >+ alarm: _(boolean)_ channel alarm disabled/enabled
->+ color: _(String:woher?)_ channel color in hexadecimal
+>+ color: _(String: woher?)_ channel color in hexadecimal
 >
 >Return value: _(text/plain)_ true/false
 >
