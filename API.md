@@ -38,14 +38,14 @@
 >
 >Return value: JSON object with nested objects/array system, channel and pitmaster.
 >
->system: (JSON object)
+>system: _(JSON object)_
 >+ time: _(long)_ unix utc timestamp
 >+ soc: _(int)_ state of charge in %
 >+ charge: _(boolean)_ battery charging
 >+ rssi: _(int)_ wifi strength in dBm
 >+ unit: _(char)_ temperature unit C or F
 >
->channel: (JSON array with nested JSON objects)
+>channel: _(JSON array with nested JSON objects)_
 >+ number: _(int)_ number of channel
 >+ name: _(String)_ name of channel
 >+ typ: _(int)_ probe typ id from /settings sensors array
@@ -55,7 +55,7 @@
 >+ alarm: _(boolean)_ enable/disable alarm
 >+ color: _(String)_ channel color hex
 >
->pitmaster:
+>pitmaster: _(JSON object)_
 >+ channel: _(int)_ channel number
 >+ pid: _(int)_ pid profile id from /settings pid array
 >+ value: _(int)_ pitmaster value in %
@@ -64,7 +64,9 @@
 >
 >Example: 
 
-`{"system":{"time":"1508849803","soc":43,"charge":false,"rssi":-62,"unit":"C"},"channel":[{"number":1,"name":"Kanal 1","typ":8,"temp":19.90,"min":10.00,"max":25.00,"alarm":false,"color":"#0C4C88"},{"number":2,"name":"Kanal 2","typ":0,"temp":999.00,"min":10.00,"max":35.00,"alarm":false,"color":"#22B14C"}],"pitmaster":{"channel":1,"pid":0,"value":0,"set":20.80,"typ":"off"}}`
+`{"system":{"time":"1508849803","soc":43,"charge":false,"rssi":-62,"unit":"C"},
+"channel":[{"number":1,"name":"Kanal 1","typ":8,"temp":19.90,"min":10.00,"max":25.00,"alarm":false,"color":"#0C4C88"},{"number":2,"name":"Kanal 2","typ":0,"temp":999.00,"min":10.00,"max":35.00,"alarm":false,"color":"#22B14C"}],
+"pitmaster":{"channel":1,"pid":0,"value":0,"set":20.80,"typ":"off"}}`
 
 
 ***
