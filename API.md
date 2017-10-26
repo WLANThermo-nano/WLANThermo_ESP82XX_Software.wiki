@@ -82,9 +82,9 @@
 >+ ap: _(String)_ AP name
 >+ host: _(String)_ host name
 >+ language: _(String)_ system language
->+ unit: _(char)_ temperature unit "C" or "F"
+>+ unit: _(char)_ temperature unit "C" = Celsius or "F" = Fahrenheit
 >+ hwalarm: _(boolean)_ hardware alarm disabled/enabled
->+ fastmode: _(boolean)_ disabled/enabled
+>+ fastmode: _(boolean)_ hide OFF-channels on OLED disabled/enabled
 >+ version: _(String)_ current firmware version
 >+ getupdate: _(String)_ firmware update version, "false" if no update available 
 >+ autoupd: _(boolean)_ autosearch for updates disabled/enabled
@@ -92,25 +92,50 @@
 >
 >**sensors**: _(JSON array with Strings)_ possible temperature probes <a name="sensor"></a>
 >
->**pid**:
->+ name
->+ id
->+ aktor
->+ Kp
->+ Ki
->+ Kd
->+ Kp_a
->+ Ki_a
->+ Kd_a
->+ DCmmin:
->+ DCmmax:
+>**pid**: _(JSON array with nested JSON pid objects for each profil)_
+>+ name: _(String)_ profil name
+>+ id: _(int)_ profil id
+>+ aktor: _(int)_ pitmaster actor from JSON aktor array
+>+ Kp: _(float)_
+>+ Ki: _(float)_
+>+ Kd: _(float)_
+>+ Kp_a: _(float)_
+>+ Ki_a: _(float)_
+>+ Kd_a: _(float)_
+>+ DCmmin: _(int)_
+>+ DCmmax: _(int)_
 >
->**iot**:
->+ name
+>**aktor**: _(JSON array with int)_
+>
+>**iot**: _(JSON object)_
+>+ TSwrite: _(String)_
+>+ TShttp: _(String)_
+>+ TSuser: _(String)_
+>+ TSchID: _(String)_
+>+ TSshow8:  _(boolean)_
+>+ TSint: _(int)_
+>+ TSon: _(boolean):
+>+ PMQhost: _(String)_
+>+ PMQport: 
+>+ PMQuser: _(String)_
+>+ PMQpass: _(String)_
+>+ PMQqos: _(int)_
+>+ PMQon: _(boolean)_
+>+ PMQint: _(int)_
+>+ TGon: _(boolean)_
+>+ TGtoken: _(String)_
+>+ TGid: _(String)_
+>+ CLon: _(boolean)_
+>+ CLtoken: _(String)_
+>+ CLint: _(int)_
 >
 >**hardware**: _(JSON array with Strings)_ possible hardwareprobes <a name="sensor"></a>
 >
->notification:
+>**notification**:
+>
+>Example:
+
+`{"system":{"time":"1509047635","ap":"NANO-AP","host":"NANO-84ce37","language":"de","unit":"C","hwalarm":false,"fastmode":false,"version":"v0.8.8","getupdate":"v0.8.9","autoupd":true,"hwversion":"V1"},"sensors":["Maverick","Fantast-Neu","Fantast","iGrill2","ET-73","Perfektion","5K3A1B","MOUSER47K","100K6A1B","Weber_6743","Santos"],"pid":[{"name":"SSR SousVide","id":0,"aktor":0,"Kp":165.00,"Ki":0.59,"Kd":1000.00,"Kp_a":100.00,"Ki_a":0.08,"Kd_a":5.00,"DCmmin":0,"DCmmax":100},{"name":"TITAN 50x50","id":1,"aktor":1,"Kp":3.80,"Ki":0.01,"Kd":128.00,"Kp_a":6.20,"Ki_a":0.00,"Kd_a":5.00,"DCmmin":25,"DCmmax":100},{"name":"Kamado 50x50","id":2,"aktor":1,"Kp":7.00,"Ki":0.02,"Kd":630.00,"Kp_a":6.20,"Ki_a":0.00,"Kd_a":5.00,"DCmmin":25,"DCmmax":100}],"aktor":["SSR","FAN","SERVO"],"iot":{"TSwrite":"","TShttp":"","TSuser":"","TSchID":"","TSshow8":false,"TSint":30,"TSon":false,"PMQhost":"192.168.2.1","PMQport":1883,"PMQuser":"","PMQpass":"","PMQqos":0,"PMQon":false,"PMQint":30,"TGon":1,"TGtoken":"280220123:AAHdw_5QeO1lfIhXU8ja_IlpSSg2gYTJXtU","TGid":"256288661","CLon":true,"CLtoken":"84ce370d7a2118d8","CLint":30},"hardware":["V1"],"notification":["telegram","pushover"]}`
 
 
 ***
@@ -131,7 +156,17 @@
 >
 >Request Authentication: yes 
 >
->Send value (in the POST request body): JSON system object (see **/settings**)
+>Arguments (in the POST request body): JSON system object (see **/settings**)
+
+>**system**: _(JSON object)_
+>+ ap: _(String: max. 13 character)_ AP name
+>+ host: _(String: max. 13 character)_ host name
+>+ language: _(String:["DE"])_ system language
+>+ unit: _(char:["C", "F"])_ temperature unit
+>+ hwalarm: _(boolean)_ hardware alarm disabled/enabled
+>+ fastmode: _(boolean)_ hide OFF-channels on OLED disabled/enabled
+>+ autoupd: _(boolean)_ autosearch for updates disabled/enabled
+>+ hwversion: _(String:[/settings hardware array](#hardware))_ hardware version 
 >
 >Return value: _(text/plain)_ true/false 
 >
@@ -151,6 +186,15 @@
 >Request Authentication: yes 
 >
 >Arguments (in the POST request body): JSON nested channel object (see **/data**)
+>
+>**channel**: _(JSON array with nested JSON channel objects for each channel)_
+>+ number: _(int:[1,8])_ channel id
+>+ name: _(String: max. 10 character)_ name of channel
+>+ typ: _(int: [/settings sensors array](#probe))_ probe typ id 
+>+ min: _(float:[-30.0,999.9])_ minimum temperature alarm 
+>+ max: _(float:[-30.0,999.9])_ maximum temperature alarm
+>+ alarm: _(boolean)_ channel alarm disabled/enabled
+>+ color: _(String:woher?)_ channel color in hexadecimal
 >
 >Return value: _(text/plain)_ true/false
 >
