@@ -2,8 +2,8 @@
 
 **Get data requests:**
 
-* [/data](#/data)
-* /settings
+* [/data](#data)
+* [/settings](#settings)
 * /info
 * /networklist
 
@@ -31,7 +31,7 @@
 * /update
 
 ***
-# /data
+# data
 
 GET  **/data**
 
@@ -69,6 +69,8 @@ GET  **/data**
 
 
 ***
+# settings
+
 GET  **/settings**
 
 >Description: Returns static data.
