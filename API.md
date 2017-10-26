@@ -48,7 +48,7 @@
 >**channel**: _(JSON array with nested JSON channel objects for each channel)_
 >+ number: _(int:[1,8])_ channel id
 >+ name: _(String)_ name of channel
->+ typ: _(int)_ probe typ id from [/settings sensors array](#probe) 
+>+ typ: _(int)_ probe typ id, matching order in /settings [JSON sensor array](#sensor) 
 >+ temp: _(float)_ temperature
 >+ min: _(float)_ minimum temperature alarm 
 >+ max: _(float)_ maximum temperature alarm
@@ -57,7 +57,7 @@
 >
 >**pitmaster**: _(JSON object)_
 >+ channel: _(int:[1,8])_ channel number
->+ pid: _(int)_ pid profile id from [/settings pid array](#pid) 
+>+ pid: _(int)_ pid profile id, matching profile in /settings [JSON pid array](#pid) 
 >+ value: _(int)_ pitmaster value in %
 >+ set: _(float)_ set temperature
 >+ typ: _(String)_ pitmaster state could be "off" / "manual" / "auto" / "autotune"
@@ -88,7 +88,7 @@
 >+ version: _(String)_ current firmware version
 >+ getupdate: _(String)_ firmware update version, "false" if no update available 
 >+ autoupd: _(boolean)_ autosearch for updates disabled/enabled
->+ hwversion: _(String)_ hardware version from [/settings hardware array](#hardware)
+>+ hwversion: _(String)_ hardware version, matching Strings in /settings [JSON hardware array](#hardware)
 >
 >**sensors**: _(JSON array with Strings)_ possible temperature probes <a name="sensor"></a>
 >
@@ -105,7 +105,7 @@
 >+ DCmmin: _(int)_
 >+ DCmmax: _(int)_
 >
->**aktor**: _(JSON array with int)_
+>**aktor**: _(JSON array with int)_ <a name="aktor"></a>
 >
 >**iot**: _(JSON object)_
 >+ TSwrite: _(String)_
@@ -129,7 +129,7 @@
 >+ CLtoken: _(String)_
 >+ CLint: _(int)_
 >
->**hardware**: _(JSON array with Strings)_ possible hardwareprobes <a name="sensor"></a>
+>**hardware**: _(JSON array with Strings)_ possible hardwareprobes <a name="hardware"></a>
 >
 >**notification**:
 >
@@ -166,7 +166,7 @@
 >+ hwalarm: _(boolean)_ hardware alarm disabled/enabled
 >+ fastmode: _(boolean)_ hide OFF-channels on OLED disabled/enabled
 >+ autoupd: _(boolean)_ autosearch for updates disabled/enabled
->+ hwversion: _(String:[/settings hardware array](#hardware))_ hardware version 
+>+ hwversion: _(String:[JSON hardware array](#hardware))_ hardware version 
 >
 >Return value: _(text/plain)_ true/false 
 >
@@ -190,7 +190,7 @@
 >**channel**: _(JSON array with nested JSON channel objects for each channel)_
 >+ number: _(int:[1,8])_ channel id
 >+ name: _(String: max. 10 character)_ name of channel
->+ typ: _(int: [/settings sensors array](#probe))_ probe typ id 
+>+ typ: _(int:[[JSON sensors array](#probe)])_ probe typ id 
 >+ min: _(float:[-30.0,999.9])_ minimum temperature alarm 
 >+ max: _(float:[-30.0,999.9])_ maximum temperature alarm
 >+ alarm: _(boolean)_ channel alarm disabled/enabled
