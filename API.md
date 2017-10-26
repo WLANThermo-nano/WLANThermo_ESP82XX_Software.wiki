@@ -2,7 +2,7 @@
 
 **Get data requests:**
 
-* [/data](##data)
+* [/data](#/data)
 * /settings
 * /info
 * /networklist
@@ -31,9 +31,9 @@
 * /update
 
 ***
-## data
+# /data
 
-### GET/data
+GET  **/data**
 
 >Description: Returns dynamic data.
 >
