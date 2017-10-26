@@ -4,23 +4,23 @@
 
 * [/data](#data)
 * [/settings](#settings)
-* /info
-* /networklist
+* [/info](#info)
+* [/networklist](#networklist)
 
 
 **Set data requests:**
-* /setsystem
-* /setchannels
-* /setpitmaster
-* /setpid
-* /setIoT
-* /setnetwork
-* /setDC
-* /setadmin
+* [/setsystem](#setsystem)
+* [/setchannels](#setchannels)
+* [/setpitmaster](#setpitmaster)
+* [/setpid](#setpid)
+* [/setIoT](#setIoT)
+* [/setnetwork](#setnetwork)
+* [/setDC](#setDC)
+* [/setadmin](#setadmin)
 
 
 **Command requests:**
-* /configreset
+* [/configreset](#configreset)
 * /restart
 * /stopwifi
 * /clearwifi
@@ -32,7 +32,7 @@
 
 ***
 
-### GET  **/data** <a name="data"></a>
+### GET  /data <a name="data"></a>
 
 >Description: Returns dynamic data.
 >
@@ -68,9 +68,8 @@
 
 
 ***
-# settings
 
-GET  **/settings**
+### GET  /settings  <a name="settings"></a>
 
 >Description: Returns static data.
 >
@@ -113,17 +112,17 @@ GET  **/settings**
 
 ***
 
-GET  /info
+### GET  /info  <a name="info"></a>
 
 
 ***
 
-GET  /networklist
+### GET  /networklist  <a name="networklist"></a>
 
 
 ***
 
-POST  **/setsystem**
+### POST  /setsystem  <a name="setsystem"></a>
 
 >Description: Sets system parameters.
 >
@@ -142,7 +141,7 @@ POST  **/setsystem**
 
 ***
 
-POST  **/setchannels**
+### POST  /setchannels  <a name="setchannels"></a>
 
 >Description: Sets channel parameters.
 >
@@ -161,7 +160,7 @@ POST  **/setchannels**
 
 ***
 
-POST  **/setpitmaster**
+### POST  /setpitmaster  <a name="setpitmaster"></a>
 
 >Description: Sets pitmaster parameters.
 >
@@ -180,7 +179,7 @@ POST  **/setpitmaster**
 
 ***
 
-POST  **/setpid**
+### POST  /setpid  <a name="setpid"></a>
 
 >Description: Sets pid parameters.
 >
@@ -199,7 +198,7 @@ POST  **/setpid**
 
 ***
 
-POST  **/setIoT**
+### POST  /setIoT  <a name="setIoT"></a>
 
 >Description: Sets IoT parameters.
 >
@@ -218,7 +217,7 @@ POST  **/setIoT**
 
 ***
 
-POST  **/setnetwork**
+### POST  /setnetwork  <a name="setnetwork"></a>
 
 >Description: Starts WiFi connection test with sent network parameters (ssid, password).
 >
@@ -237,7 +236,7 @@ POST  **/setnetwork**
 
 ***
 
-GET **/setDC**
+### GET /setDC  <a name="setDC"></a>
 
 >Description: Starts DC limits test with sent min or max value.
 >
@@ -257,7 +256,7 @@ GET **/setDC**
 
 ***
 
-POST  **/setadmin**
+### POST  /setadmin  <a name="setadmin"></a>
 
 >Description: Change password for admin profil.
 >
@@ -274,7 +273,7 @@ POST  **/setadmin**
 
 ***
 
-POST  /configreset
+### POST  /configreset  <a name="configreset"></a>
 
 >Description: Resets configuration to default.
 >
