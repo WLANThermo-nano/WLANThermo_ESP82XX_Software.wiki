@@ -1,4 +1,4 @@
-## HTTP
+## HTTP <a name="HTTP"></a>
 
 **Get data requests:**
 
@@ -36,27 +36,27 @@
 
 >Description: Returns dynamic data.
 >
->Return value: JSON object with nested objects/array **system**, **channel **and **pitmaster**.
+>Return value: JSON object with nested objects/array **system**, **channel** and **pitmaster**.
 >
 >**system**: _(JSON object)_
 >+ time: _(long)_ current unix timestamp
 >+ soc: _(int)_ state of charge in %
->+ charge: _(boolean)_ battery charging
+>+ charge: _(boolean)_ battery charging off/on
 >+ rssi: _(int)_ wifi strength in dBm
->+ unit: _(char)_ temperature unit "C" or "F"
+>+ unit: _(char)_ temperature unit  "C" = Celsius or "F" = Fahrenheit
 >
->**channel**: _(JSON array with nested JSON channel objects for each channel)_
->+ number: _(int:[1,8])_ channel id
+>**channel**: _(JSON array with nested JSON channel objects for each channel)_ <a name="channel"></a>
+>+ number: _(int)_ channel id
 >+ name: _(String)_ name of channel
 >+ typ: _(int)_ probe typ id, matching order in /settings [JSON sensor array](#sensor) 
->+ temp: _(float)_ temperature
+>+ temp: _(float)_ current temperature
 >+ min: _(float)_ minimum temperature alarm 
 >+ max: _(float)_ maximum temperature alarm
 >+ alarm: _(boolean)_ channel alarm disabled/enabled
 >+ color: _(String)_ channel color in hexadecimal
 >
 >**pitmaster**: _(JSON object)_
->+ channel: _(int:[1,8])_ channel number
+>+ channel: _(int)_ channel number, matching possible channels in /data [JSON channel array](#channel)
 >+ pid: _(int)_ pid profile id, matching profile in /settings [JSON pid array](#pid) 
 >+ value: _(int)_ pitmaster value in %
 >+ set: _(float)_ set temperature
@@ -68,14 +68,14 @@
 "channel":[{"number":1,"name":"Kanal 1","typ":8,"temp":19.90,"min":10.00,"max":25.00,"alarm":false,"color":"#0C4C88"},{"number":2,"name":"Kanal 2","typ":0,"temp":999.00,"min":10.00,"max":35.00,"alarm":false,"color":"#22B14C"}],
 "pitmaster":{"channel":1,"pid":0,"value":0,"set":20.80,"typ":"off"}}`
 
-
+[up](#HTTP)
 ***
 
 ### GET  /settings  <a name="settings"></a>
 
 >Description: Returns static data.
 >
->Return value: JSON object with nested objects/arrays **system**, **sensors**, **pid**, **aktor**, **iot**, **hardware **and **notification**.
+>Return value: JSON object with nested objects/arrays **system**, **sensors**, **pid**, **aktor**, **iot**, **hardware** and **notification**.
 >
 >**system**:
 >+ time: _(long)_ current unix timestamp
@@ -95,17 +95,17 @@
 >**pid**: _(JSON array with nested JSON pid objects for each profil)_ <a name="pid"></a>
 >+ name: _(String)_ profil name
 >+ id: _(int)_ profil id
->+ aktor: _(int)_ pitmaster actor from JSON aktor array
->+ Kp: _(float)_
->+ Ki: _(float)_
->+ Kd: _(float)_
+>+ aktor: _(int)_ pitmaster actor, matching Strings in /settings [JSON aktor array](#aktor)
+>+ Kp: _(float)_ proportional factor
+>+ Ki: _(float)_ integral factor
+>+ Kd: _(float)_ differential factor
 >+ Kp_a: _(float)_
 >+ Ki_a: _(float)_
 >+ Kd_a: _(float)_
 >+ DCmmin: _(int)_
 >+ DCmmax: _(int)_
 >
->**aktor**: _(JSON array with int)_ <a name="aktor"></a>
+>**aktor**: _(JSON array with Strings)_ <a name="aktor"></a>
 >
 >**iot**: _(JSON object)_
 >+ TSwrite: _(String)_
@@ -131,23 +131,23 @@
 >
 >**hardware**: _(JSON array with Strings)_ possible hardware versions <a name="hardware"></a>
 >
->**notification**:
+>**notification**: _(JSON array with Strings)_ possible notification services <a name="notification"></a>
 >
 >Example:
 
-`{"system":{"time":"1509047635","ap":"NANO-AP","host":"NANO-84ce37","language":"de","unit":"C","hwalarm":false,"fastmode":false,"version":"v0.8.8","getupdate":"v0.8.9","autoupd":true,"hwversion":"V1"},"sensors":["Maverick","Fantast-Neu","Fantast","iGrill2","ET-73","Perfektion","5K3A1B","MOUSER47K","100K6A1B","Weber_6743","Santos"],"pid":[{"name":"SSR SousVide","id":0,"aktor":0,"Kp":165.00,"Ki":0.59,"Kd":1000.00,"Kp_a":100.00,"Ki_a":0.08,"Kd_a":5.00,"DCmmin":0,"DCmmax":100},{"name":"TITAN 50x50","id":1,"aktor":1,"Kp":3.80,"Ki":0.01,"Kd":128.00,"Kp_a":6.20,"Ki_a":0.00,"Kd_a":5.00,"DCmmin":25,"DCmmax":100},{"name":"Kamado 50x50","id":2,"aktor":1,"Kp":7.00,"Ki":0.02,"Kd":630.00,"Kp_a":6.20,"Ki_a":0.00,"Kd_a":5.00,"DCmmin":25,"DCmmax":100}],"aktor":["SSR","FAN","SERVO"],"iot":{"TSwrite":"","TShttp":"","TSuser":"","TSchID":"","TSshow8":false,"TSint":30,"TSon":false,"PMQhost":"192.168.2.1","PMQport":1883,"PMQuser":"","PMQpass":"","PMQqos":0,"PMQon":false,"PMQint":30,"TGon":1,"TGtoken":"280220123:AAHdw_5QeO1lfIhXU8ja_IlpSSg2gYTJXtU","TGid":"256288661","CLon":true,"CLtoken":"84ce370d7a2118d8","CLint":30},"hardware":["V1"],"notification":["telegram","pushover"]}`
+`{"system":{"time":"1509047635","ap":"NANO-AP","host":"NANO-84ce37","language":"de","unit":"C","hwalarm":false,"fastmode":false,"version":"v0.8.8","getupdate":"v0.8.9","autoupd":true,"hwversion":"V1"},"sensors":["Maverick","Fantast-Neu","Fantast","iGrill2","ET-73","Perfektion","5K3A1B","MOUSER47K","100K6A1B","Weber_6743","Santos"],"pid":[{"name":"SSR SousVide","id":0,"aktor":0,"Kp":165.00,"Ki":0.59,"Kd":1000.00,"Kp_a":100.00,"Ki_a":0.08,"Kd_a":5.00,"DCmmin":0,"DCmmax":100},{"name":"TITAN 50x50","id":1,"aktor":1,"Kp":3.80,"Ki":0.01,"Kd":128.00,"Kp_a":6.20,"Ki_a":0.00,"Kd_a":5.00,"DCmmin":25,"DCmmax":100},{"name":"Kamado 50x50","id":2,"aktor":1,"Kp":7.00,"Ki":0.02,"Kd":630.00,"Kp_a":6.20,"Ki_a":0.00,"Kd_a":5.00,"DCmmin":25,"DCmmax":100}],"aktor":["SSR","FAN","SERVO"],"iot":{"TSwrite":"","TShttp":"","TSuser":"","TSchID":"","TSshow8":false,"TSint":30,"TSon":false,"PMQhost":"192.168.2.1","PMQport":1883,"PMQuser":"","PMQpass":"","PMQqos":0,"PMQon":false,"PMQint":30,"TGon":1,"TGtoken":"","TGid":"","CLon":true,"CLtoken":"84ce370d7a2118d8","CLint":30},"hardware":["V1"],"notification":["telegram","pushover"]}`
 
-
+[up](#HTTP)
 ***
 
 ### GET  /info  <a name="info"></a>
 
-
+[up](#HTTP)
 ***
 
 ### GET  /networklist  <a name="networklist"></a>
 
-
+[up](#HTTP)
 ***
 
 ### POST  /setsystem  <a name="setsystem"></a>
@@ -157,7 +157,7 @@
 >Request Authentication: yes 
 >
 >Arguments (in the POST request body): JSON system object (see **/settings**)
-
+>
 >**Used keys:**
 >+ ap: _(String: max. 13 character)_ AP name
 >+ host: _(String: max. 13 character)_ host name
@@ -176,7 +176,7 @@
 
 `{"ap":"NANO-AP","host":"NANO-82e0b3","language":"de","unit":"C","hwalarm":false,"fastmode":false,"autoupd":true,"hwversion":"V1"}`
 
-
+[up](#HTTP)
 ***
 
 ### POST  /setchannels  <a name="setchannels"></a>
@@ -204,7 +204,7 @@
 
 `{"number":1,"name":"Kanal 1","typ":0,"temp":24.50,"min":10.00,"max":35.00,"alarm":false,"color":"#0C4C88"}`
 
-
+[up](#HTTP)
 ***
 
 ### POST  /setpitmaster  <a name="setpitmaster"></a>
@@ -230,7 +230,7 @@
 
 `{"channel":1,"pid":0,"value":0,"set":50.00,"typ":"off"}`
 
-
+[up](#HTTP)
 ***
 
 ### POST  /setpid  <a name="setpid"></a>
@@ -249,7 +249,7 @@
 
 `[{"name":"SSR SousVide","id":0,"aktor":0,"Kp":165.00,"Ki":0.59,"Kd":1000.00,"Kp_a":100.00,"Ki_a":0.08,"Kd_a":5.00,"DCmmin":0,"DCmmax":100}]`
 
-
+[up](#HTTP)
 ***
 
 ### POST  /setIoT  <a name="setIoT"></a>
@@ -268,7 +268,7 @@
 
 `{"TSwrite":"","TShttp":"","TSuser":"","TSchID":"","TSshow8":false,"TSint":30,"TSon":false,"PMQhost":"192.168.2.1","PMQport":1883,"PMQuser":"","PMQpass":"","PMQqos":0,"PMQon":false,"PMQint":30,"TGon":1,"TGtoken":"","TGid":"","CLon":false,"CLtoken":"84ce370d7a2118d8","CLint":30}`
 
-
+[up](#HTTP)
 ***
 
 ### POST  /setnetwork  <a name="setnetwork"></a>
@@ -287,7 +287,7 @@
 
 `{"ssid":"xxx","password":"xxx"}`
 
-
+[up](#HTTP)
 ***
 
 ### GET /setDC  <a name="setDC"></a>
@@ -307,7 +307,7 @@
 
 `/setDC?aktor=1&dc=0&val=100`
 
-
+[up](#HTTP)
 ***
 
 ### POST  /setadmin  <a name="setadmin"></a>
@@ -324,7 +324,7 @@
 >
 >Example: 
 
-
+[up](#HTTP)
 ***
 
 ### POST  /configreset  <a name="configreset"></a>
@@ -337,5 +337,5 @@
 >
 >Return value: true/false 
 
-
+[up](#HTTP)
 
