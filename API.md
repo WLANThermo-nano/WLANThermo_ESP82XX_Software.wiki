@@ -60,7 +60,7 @@
 >+ pid: _(int)_ pid profile id, matching profile in /settings [JSON pid array](#pid) 
 >+ value: _(int)_ pitmaster value in %
 >+ set: _(float)_ set temperature
->+ typ: _(String)_ pitmaster state could be "off" / "manual" / "auto" / "autotune"
+>+ typ: _(String)_ pitmaster state can be "off" / "manual" / "auto" / "autotune"
 >
 >Example: 
 
@@ -92,7 +92,7 @@
 >
 >**sensors**: _(JSON array with Strings)_ possible temperature probes <a name="sensor"></a>
 >
->**pid**: _(JSON array with nested JSON pid objects for each profil)_
+>**pid**: _(JSON array with nested JSON pid objects for each profil)_ <a name="pid"></a>
 >+ name: _(String)_ profil name
 >+ id: _(int)_ profil id
 >+ aktor: _(int)_ pitmaster actor from JSON aktor array
@@ -158,7 +158,7 @@
 >
 >Arguments (in the POST request body): JSON system object (see **/settings**)
 
->**system**: _(JSON object)_
+>**Used keys:**
 >+ ap: _(String: max. 13 character)_ AP name
 >+ host: _(String: max. 13 character)_ host name
 >+ language: _(String: ["DE"])_ system language
@@ -187,7 +187,7 @@
 >
 >Arguments (in the POST request body): JSON nested channel object (see **/data**)
 >
->**channel**: _(JSON array with nested JSON channel objects for each channel)_
+>**Used keys:**
 >+ number: _(int: [1, 8])_ channel id
 >+ name: _(String: max. 10 character)_ name of channel
 >+ typ: _(int:[[JSON sensors array](#probe)])_ probe typ id 
@@ -214,6 +214,13 @@
 >Request Authentication: yes 
 >
 >Arguments (in the POST request body): JSON pitmaster object (see **/data**)
+>
+>**Used keys:**
+>+ channel: _(int: [1, 8])_ channel number, only used for "auto" and "autotune"
+>+ pid: _(int: [[JSON pid array](#pid)])_ pid profile id  
+>+ value: _(int: [0, 100])_ pitmaster value in %, only used for "manual"
+>+ set: _(float: [0.0, 999.9])_ set temperature, only used for "auto" and "autotune"
+>+ typ: _(String: ["off", "manual", "auto", "autotune"])_ pitmaster state
 >
 >Return value: _(text/plain)_ true/false
 >
@@ -274,7 +281,7 @@
 >
 >Return value: _(text/plain)_ true/false
 >
->Remarks: Sent parameters are only saved if Wifi connection could be established. Limit ssid to 32 characters and password to 63 characters. Possible password characters: &%_~!@#$^*()-+|={}[]:;<>?,./`Aa1234567890. Don’t use '\". 
+>Remarks: Sent ssid and password are only saved if Wifi connection could be established. Limit ssid to 32 characters and password to 63 characters. Possible password characters: &%_~!@#$^*()-+|={}[]:;<>?,./`Aa1234567890. Don’t use '\". 
 >
 >Example: 
 
