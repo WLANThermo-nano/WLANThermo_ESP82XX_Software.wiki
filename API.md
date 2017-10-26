@@ -31,9 +31,8 @@
 * /update
 
 ***
-# data
 
-GET  **/data**
+GET  **/data** <a name="data"></a>
 
 >Description: Returns dynamic data.
 >
