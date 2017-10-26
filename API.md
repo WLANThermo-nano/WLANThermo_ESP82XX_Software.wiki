@@ -129,7 +129,7 @@
 >+ CLtoken: _(String)_
 >+ CLint: _(int)_
 >
->**hardware**: _(JSON array with Strings)_ possible hardwareprobes <a name="hardware"></a>
+>**hardware**: _(JSON array with Strings)_ possible hardware versions <a name="hardware"></a>
 >
 >**notification**:
 >
