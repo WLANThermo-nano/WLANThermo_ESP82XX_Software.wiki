@@ -32,6 +32,7 @@
 
 ***
 data
+
 GET  **/data**
 
 >Description: Returns dynamic data.
