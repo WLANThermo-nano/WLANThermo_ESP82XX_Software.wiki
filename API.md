@@ -31,7 +31,7 @@
 * /update
 
 ***
-data
+#data
 
 GET  **/data**
 
