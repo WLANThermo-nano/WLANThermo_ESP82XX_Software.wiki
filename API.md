@@ -36,31 +36,31 @@
 
 >Description: Returns dynamic data.
 >
->Return value: JSON object with nested objects/array system, channel and pitmaster.
+>Return value: JSON object with nested objects/array **system**, **channel **and **pitmaster**.
 >
 >**system**: _(JSON object)_
->+ time: _(long)_ unix utc timestamp
+>+ time: _(long)_ current unix timestamp
 >+ soc: _(int)_ state of charge in %
 >+ charge: _(boolean)_ battery charging
 >+ rssi: _(int)_ wifi strength in dBm
->+ unit: _(char)_ temperature unit C or F
+>+ unit: _(char)_ temperature unit "C" or "F"
 >
->**channel**: _(JSON array with nested JSON objects)_
->+ number: _(int)_ number of channel
+>**channel**: _(JSON array with nested JSON channel objects for each channel)_
+>+ number: _(int:[1,8])_ channel id
 >+ name: _(String)_ name of channel
->+ typ: _(int)_ probe typ id from /settings sensors array
+>+ typ: _(int)_ probe typ id from [/settings sensors array](#probe) 
 >+ temp: _(float)_ temperature
 >+ min: _(float)_ minimum temperature alarm 
 >+ max: _(float)_ maximum temperature alarm
->+ alarm: _(boolean)_ enable/disable alarm
->+ color: _(String)_ channel color hex
+>+ alarm: _(boolean)_ channel alarm disabled/enabled
+>+ color: _(String)_ channel color in hexadecimal
 >
 >**pitmaster**: _(JSON object)_
->+ channel: _(int)_ channel number
->+ pid: _(int)_ pid profile id from /settings pid array
+>+ channel: _(int:[1,8])_ channel number
+>+ pid: _(int)_ pid profile id from [/settings pid array](#pid) 
 >+ value: _(int)_ pitmaster value in %
->+ set: _(float)_ set temperatur
->+ typ: _(String)_ pitmaster state off / manual / auto / autotune
+>+ set: _(float)_ set temperature
+>+ typ: _(String)_ pitmaster state could be "off" / "manual" / "auto" / "autotune"
 >
 >Example: 
 
@@ -75,24 +75,24 @@
 
 >Description: Returns static data.
 >
->Return value: JSON object with nested objects system, sensors, pid, aktor, iot, hardware and notification.
+>Return value: JSON object with nested objects/arrays **system**, **sensors**, **pid**, **aktor**, **iot**, **hardware **and **notification**.
 >
->system:
->+ time:
->+ ap:
->+ host:
->+ language:
->+ unit:
->+ hwalarm:
->+ fastmode:
->+ version:
->+ getupdate:
->+ autoupd:
->+ hwversion:
+>**system**:
+>+ time: _(long)_ current unix timestamp
+>+ ap: _(String)_ AP name
+>+ host: _(String)_ host name
+>+ language: _(String)_ system language
+>+ unit: _(char)_ temperature unit "C" or "F"
+>+ hwalarm: _(boolean)_ hardware alarm disabled/enabled
+>+ fastmode: _(boolean)_ disabled/enabled
+>+ version: _(String)_ current firmware version
+>+ getupdate: _(String)_ firmware update version, "false" if no update available 
+>+ autoupd: _(boolean)_ autosearch for updates disabled/enabled
+>+ hwversion: _(String)_ hardware version from [/settings hardware array](#hardware)
 >
->sensors:
+>**sensors**: _(JSON array with Strings)_ possible temperature probes <a name="sensor"></a>
 >
->pid:
+>**pid**:
 >+ name
 >+ id
 >+ aktor
@@ -105,9 +105,10 @@
 >+ DCmmin:
 >+ DCmmax:
 >
->iot:
+>**iot**:
+>+ name
 >
->hardware:
+>**hardware**: _(JSON array with Strings)_ possible hardwareprobes <a name="sensor"></a>
 >
 >notification:
 
