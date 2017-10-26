@@ -2,7 +2,7 @@
 
 **Get data requests:**
 
-* [/data](#data)
+* [/data](##data)
 * /settings
 * /info
 * /networklist
