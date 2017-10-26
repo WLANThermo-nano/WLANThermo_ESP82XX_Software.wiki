@@ -32,7 +32,7 @@
 
 ***
 
-GET  **/data** <a name="data"></a>
+### GET  **/data** <a name="data"></a>
 
 >Description: Returns dynamic data.
 >
