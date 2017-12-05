@@ -5,5 +5,5 @@
 1. [Bedienung](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Bedienung)
     1. [OLED] 
     1. [WEBSITE]
-1. [Sicherheitshinweis](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Sicherheitshinweis)
+1. [Sicherheitshinweis](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Safety-Information)
 1. [API](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/API)
