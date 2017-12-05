@@ -1,4 +1,3 @@
-### Quick Start
 
 Beim Erwerb eines Komplettsystems empfehlen sich folgende erste Schritte nach dem Auspackung:
 
