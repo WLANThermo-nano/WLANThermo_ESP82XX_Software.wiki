@@ -10,7 +10,7 @@ Welcome to the WLANThermo Nano wiki!
 1. [Bedienung]
     1. [OLED]
     1. [WEBSITE]
-1. [Einkaufsliste]
+1. [Sicherheitshinweis](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Sicherheitshinweis)
 1. [API](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/API)
 
 
