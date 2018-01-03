@@ -55,7 +55,8 @@
 >+ alarm: _(boolean)_ channel alarm disabled/enabled
 >+ color: _(String)_ channel color in hexadecimal
 >
->**pitmaster**: _(JSON object)_
+>**pitmaster**: _(JSON array with nested JSON pitmaster objects)_ <a name="pitmaster"></a>
+>+ id: _(int)_ pitmaster id
 >+ channel: _(int)_ channel number, matching possible channels in /data [JSON channel array](#channel)
 >+ pid: _(int)_ pid profile id, matching profile in /settings [JSON pid array](#pid) 
 >+ value: _(int)_ pitmaster value in %
@@ -66,7 +67,7 @@
 
 `{"system":{"time":"1508849803","soc":43,"charge":false,"rssi":-62,"unit":"C"},
 "channel":[{"number":1,"name":"Kanal 1","typ":8,"temp":19.90,"min":10.00,"max":25.00,"alarm":false,"color":"#0C4C88"},{"number":2,"name":"Kanal 2","typ":0,"temp":999.00,"min":10.00,"max":35.00,"alarm":false,"color":"#22B14C"}],
-"pitmaster":{"channel":1,"pid":0,"value":0,"set":20.80,"typ":"off"}}`
+"pitmaster":[{"id":0,"channel":1,"pid":0,"value":0,"set":20.80,"typ":"off"}]}`
 
 [up](#HTTP)
 ***
@@ -213,9 +214,10 @@
 >
 >Request Authentication: yes 
 >
->Arguments (in the POST request body): JSON pitmaster object (see [**/data**](#data))
+>Arguments (in the POST request body): JSON pitmaster array with nested pitmaster objects (see [**/data**](#data))
 >
 >**Used keys in JSON pitmaster object:**
+>+ id: _(int: [0, 1])_ pitmaster id
 >+ channel: _(int: [1, 8])_ channel number, only used for "auto" and "autotune"
 >+ pid: _(int: [[JSON pid array](#pid)])_ pid profile id  
 >+ value: _(int: [0, 100])_ pitmaster value in %, only used for "manual"
@@ -224,11 +226,11 @@
 >
 >Return value: _(text/plain)_ true/false
 >
->Remarks: Send only the whole JSON pitmaster object, otherwise it fails. 
+>Remarks: Send only a complete nested JSON pitmaster object (or more objects) in the JSON array, otherwise it fails. 
 >
 >Example: 
 
-`{"channel":1,"pid":0,"value":0,"set":50.00,"typ":"off"}`
+`[{"id":0,"channel":1,"pid":0,"value":0,"set":50.00,"typ":"off"}]`
 
 [up](#HTTP)
 ***
@@ -262,7 +264,7 @@
 >
 >Return value: _(text/plain)_ true/false
 >
->Remarks: Send the whole IoT object with all keys or selected keys.
+>Remarks: Send the complete IoT object with all keys or selected keys.
 >
 >Example: 
 
