@@ -160,8 +160,8 @@
 >Arguments (in the POST request body): JSON system object (see [**/settings**](#settings))
 >
 >**Used keys in JSON system object:**
->+ ap: _(String: max. 13 character)_ AP name
->+ host: _(String: max. 13 character)_ host name
+>+ ap: _(String: max. 13 character, UTF8)_ AP name
+>+ host: _(String: max. 13 character, UTF8)_ host name
 >+ language: _(String: ["DE"])_ system language
 >+ unit: _(char: ["C", "F"])_ temperature unit
 >+ hwalarm: _(boolean)_ hardware alarm disabled/enabled
@@ -190,7 +190,7 @@
 >
 >**Used keys in JSON channel object:**
 >+ number: _(int: [1, 8])_ channel id
->+ name: _(String: max. 10 character)_ name of channel
+>+ name: _(String: max. 10 character, UTF8)_ name of channel
 >+ typ: _(int:[[JSON sensors array](#probe)])_ probe typ id 
 >+ min: _(float: [-30.0, 999.9])_ minimum temperature alarm 
 >+ max: _(float: [-30.0, 999.9])_ maximum temperature alarm
