@@ -7,6 +7,8 @@ Welcome to the WLANThermo Nano wiki!
 1. [QuickStart](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/QuickStart)
 1. [Hardware]
 1. [Funktionen]
+    1. [CLOUD](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Cloud)
+    1. [PITMASTER]
 1. [Bedienung]
     1. [OLED]
     1. [WEBSITE]
