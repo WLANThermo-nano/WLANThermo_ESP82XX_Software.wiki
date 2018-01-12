@@ -6,4 +6,6 @@
     1. [OLED] 
     1. [WEBSITE]
 1. [Sicherheitshinweis](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Safety-Information)
-1. [API](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/API)
+1. [API]
+    1. [HTTP](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/API)
+    1. [MQTT]
