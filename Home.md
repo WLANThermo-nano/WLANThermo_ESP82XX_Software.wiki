@@ -13,13 +13,13 @@ Welcome to the WLANThermo Nano wiki!
    * [Thingspeak](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Thingspeak)
    * [Private MQTT](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Private-MQTT)
    * [Push Notification](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Push-Notification)    
-1. [Bedienung]
-    * [OLED]
+1. [Bedienung](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Bedienung)
+    * [OLED](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/OLED)
     * [Webinterface](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Webinterface) 
 1. [Sicherheitshinweis](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Safety-Information)
-1. [API]
-    * [HTTP](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/API)
-    * [MQTT]
+1. [API](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/API)
+    * [HTTP](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/HTTP)
+    * [MQTT](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/MQTT)
 
 
 
