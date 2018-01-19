@@ -5,8 +5,8 @@ Welcome to the WLANThermo Nano wiki!
 
 1. [Vorwort](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Vorwort)
 1. [QuickStart](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/QuickStart)
-1. [Hardware]
-1. [Funktionen]
+1. [Hardware](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Hardware)
+1. [Funktionen](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Funktionen)
    * [WLAN](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/WLAN)
    * [Pitmaster](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Pitmaster)    
    * [Nano Cloud Service](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Nano-Cloud-Service)
