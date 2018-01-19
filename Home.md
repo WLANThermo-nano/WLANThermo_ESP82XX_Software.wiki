@@ -15,7 +15,7 @@ Welcome to the WLANThermo Nano wiki!
    * [Push Notification](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Push-Notification)    
 1. [Bedienung]
     * [OLED]
-    * [WEBSITE]
+    * [Webinterface](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Webinterface) 
 1. [Sicherheitshinweis](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Safety-Information)
 1. [API]
     * [HTTP](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/API)
