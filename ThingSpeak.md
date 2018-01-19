@@ -4,7 +4,7 @@ Zur Ausführung dieser Funktion benötigt dein WLANThermo Nano einen Internetzug
 
 Die Übermittlung von Daten an den ThingSpeak-Dienst kannst du im Webinterface deines WLANThermos im Reiter "IoT" im Bereich "Thingspeak" aktivieren. Damit Daten an den ThingSpeak-Dienst übermittelt werden können, musst du nach der Registrierung bei [ThingSpeak](https://thingspeak.com/) dort einen Channel zum Aufzeichnen der Daten erstellen. Bei der Erstellung erhältst du einen sog. "Channel Write API Key" und eine "Channel ID". Beachte hierfür und für die Erstellung individueller Anwendungen auch die [Hilfestellungen](https://de.mathworks.com/help/thingspeak/collect-data-in-a-new-channel.html?requestedDomain=true) von ThingSpeak. Ist der Channel erstellt, trägst du den "Channel Write API Key" und die "Channel ID" deines Channels im Webinterface deines WLANThermo ein und speicherst die Einstellungen.
 
-<img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Web%20GUI/Thinkspeak.JPG" alt="Einstellungen Nano Cloud" width="700">
+<img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Web%20GUI/Thingspeak.png" alt="Einstellungen Nano Cloud" width="700">
 <br><br/>
 
 Dein WLANThermo übermittelt nach der Aktivierung automatisch die Temperaturdaten der acht Messkanäle im eingestellten Sendeintervall. Da ein ThingSpeak-Channel nur acht Messkanäle empfangen kann, kannst du über die Option "Batterieladezustand anstatt CH8" die übermittelten Daten anpassen, sodass anstatt der gemessenen Temperaturen von Kanal 8 der aktuelle Batterieladezustand übermittelt wird.
