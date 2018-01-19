@@ -4,4 +4,4 @@
 * [Push Notification](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Push-Notification)
 * [Private MQTT](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Private-MQTT)
 * [WLAN](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/WLAN)
-* [PITMASTER]
+* [Pitmaster](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Pitmaster)
