@@ -4,5 +4,5 @@ Das Projekt WLANThermo Nano digitalisiert deinen Grillprozess und schafft eine P
 
 Wir übernehmen keine Haftung für irgendwelche Schäden an Geräten oder Lebensmittel. Die Benutzung ist ausschließlich auf eigene Gefahr!
 
-<img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/WLANThermo-nano-Logo-vektor-Scwarz.png" alt="Nano" width="700">
+<img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/WLANThermo-nano-Logo-vektor-Scwarz.png" alt="Nano" width="600">
 <br><br/>
