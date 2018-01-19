@@ -7,7 +7,7 @@ Die Übermittlung von Daten an den ThingSpeak-Dienst kannst du im Webinterface d
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Web%20GUI/Thinkspeak.JPG" alt="Einstellungen Nano Cloud" width="700">
 <br><br/>
 
-Dein WLANThermo übermittelt nach der Aktivierung automatisch die Temperaturdaten der acht Messkanäle im eingestellten Sendeintervall. Da ein ThingSpeak-Channel nur acht Messkanäle empfangen kann, kannst du über die Option "Batterieladezustand anstatt CH8" die übermittelten Daten anpassen, sodass anstatt der Messdaten von Kanal 8 der aktuelle Batterieladezustand übermittelt wird.
+Dein WLANThermo übermittelt nach der Aktivierung automatisch die Temperaturdaten der acht Messkanäle im eingestellten Sendeintervall. Da ein ThingSpeak-Channel nur acht Messkanäle empfangen kann, kannst du über die Option "Batterieladezustand anstatt CH8" die übermittelten Daten anpassen, sodass anstatt der gemessenen Temperaturen von Kanal 8 der aktuelle Batterieladezustand übermittelt wird.
 
 Über die ThingSpeak-Funktion [ThingHTTP](https://de.mathworks.com/help/thingspeak/thinghttp-app.html) kann der ThingSpeak-Dienst auch als Vermittler dienen, der bspw. bei einer Temperaturüberschreitung einen zusätzlichen Alarm an einen externen Dienst sendet. Durch das Einrichten dieser Funktion in ThingSpeak und dem Eintragen des "ThingHTTP API Key" im Nano-Webinterface aktivierst du diese Funktion in deinem WLANThermo. 
 Achtung: Die selbe Funktionalität kann auch mit der im WLANThermo integrierten Push Notification- Funktion erreicht werden. Sobald ein "ThingHTTP API Key" eingetragen und der ThingSpeak-Service aktiviert sind, wird die interne Push Notification nicht mehr bedient.
