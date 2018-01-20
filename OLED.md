@@ -55,7 +55,7 @@ Wenn der Schnelllauf in den [Systemeinstellungen](https://github.com/WLANThermo-
 <br><br/>
 **Alarmfunktion**<br>
 
-Sobald ein Grenzwert über- bzw. unterschritten wird, erscheint im Display ein Warnhinweis mit der Angabe des betroffen Kanals. Sollten mehrere Kanäle betroffen sein, erscheint nacheinander zu jedem Kanal ein entsprechender Hinweis. Über die Pushbuttons kann der Alarm quittiert werden.
+Sobald ein Grenzwert über- bzw. unterschritten wird, fängt die Temperaturanzeige des entsprechenden Kanals an zu blinken. Ist zusätzlich die Alarmierung per Hardwaresummer aktivirt, erscheint im Display ein Warnhinweis mit der Angabe des betroffen Kanals. Sollten mehrere Kanäle betroffen sein, erscheint nacheinander zu jedem Kanal ein entsprechender Hinweis. Über die Pushbuttons kann der Alarm quittiert werden und der Hardwaresummer deaktiviert werden.
 
 <br><br/>
 **Änderungsmodus**<br>
