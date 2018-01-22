@@ -1,4 +1,4 @@
-Deine Nano verfügt über eine eigene Schnittstelle zur Benachrichtigung auf deine mobiles Endgerät bei einem Kanalalarm entweder über den Messaging-Dienst [Telegram](https://telegram.org/) (kostenlos) oder den Notification-Dienst [pushover](https://pushover.net/) (kostenpflichtig).
+Deine Nano verfügt über eine eigene Schnittstelle zur Sendung einer Alarm-Benachrichtigung auf deine mobiles Endgerät bei einem Kanalalarm entweder über den Messaging-Dienst [Telegram](https://telegram.org/) (kostenlos) oder den Notification-Dienst [pushover](https://pushover.net/) (kostenpflichtig).
 
 Erfordert die Aktivierung der Push-Benachrichtigung in den [Kanal-Einstellungen](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Kanal-Einstellungen), Internetzugriff sowie einen Account beim jeweiligen externen Benachrichtigungs-Dienst. Folgende Daten werden vom Dienst benötigt:
 
