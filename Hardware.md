@@ -10,7 +10,7 @@ Der WLANThermo-Tradition folgend, handelt es sich beim WLANThermo Nano ebenfalls
 * Unterstützung für Temperaturfühler von Maverick, Fantast. iGrill etc. (siehe Hinweis weiter unten)
 * Temperaturmessbereich etwa 0 °C - 300 °C, abhängig von den verwendeten Fühlern
 * Temperaturmessgenaugigkeit: 0,2 °C
-* energieautonomer Betrieb > 30 h (je nach Wifi-Empfang) durch integrierten 1500 mAh LiPo-Batterie und sehr geringem Stromverbrauch
+* energieautonomer Betrieb > 24 h (je nach Wifi-Empfang) durch integrierten 1500 mAh LiPo-Batterie und sehr geringem Stromverbrauch
 * 1-Platinen-Lösung, kein zusätzliches Verkabeln und Anlöten zusätzlicher Komponenten notwendig
 * Darstellung der Temperaturwerte auf einem zweifarbigen 0,96 Zoll OLED-Display – kein Touch
 * Bedienung über 2 Bedientasten auf der Oberseite
