@@ -6,7 +6,7 @@ Erfordert die Aktivierung der Push-Benachrichtigung in den [Kanal-Einstellungen]
 **Pushover**: API Token/Key, User Key
 
 Informationen zur Einrichtung eines Telegram-Bots und dem Auslesen des Token sowie der ChatID z.B. unter: [Link](https://www.tutonaut.de/anleitung-einfuehrung-in-telegram-bots-nachrichten-und-dateien-aus-dem-terminal-senden/).<br>
-Informationen zur Einrichtung eines pushover-Accounts unter [pushover](https://pushover.net/).
+Informationen zur Einrichtung eines pushover-Accounts unter [pushover](https://pushover.net/support).
 
 Nach dem Eintragen der Dienst-Daten kannst du dir zum Testen der Daten eine Testnachricht schicken lassen. Hierfür einfach den Button "Testnachricht senden" nutzen. Danach bitte nicht vergessen die Einstellungen zu Speichern.
 
