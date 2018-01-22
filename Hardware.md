@@ -21,6 +21,7 @@ Der WLANThermo-Tradition folgend, handelt es sich beim WLANThermo Nano ebenfalls
 * integrierter Hardwaresummer zur Vorortalarmierung
 * Pitmasterausgang zum direkten Anschluss eines Solid-State-Relais (leistungshungrigere Aktoren wie Lüfter und Servos können über eine zusätzliche Pitmaster-Platine mit eigener Energieversorgung angeschlossen werden, siehe weiter unten)
 * für den 3D-Druck konzipiertes zweiteiliges Wechselgehäuse mit integrierten Magneten für einen stabilen Halt auf allen magnetischen Unterlagen
+* minimale Größe: 60 x 60 x 20 mm
 
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/Schema.png" alt="Schema" width="900">
 <br><br/>
