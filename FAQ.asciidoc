@@ -1,0 +1,3 @@
+Meine Fühler zeigen im Grill unterschiedliche Temperaturen. Wie kann ich überprüfen, ob sie noch richtig funktionieren?
+
+Einen Topf mit Wasser kochen und vom Herd nehmen. Rühr das Wasser gut durch, damit die Temperatur möglichst gleich ist. Dann hänge die Fühler rein (halbe Länge) und warte fünf Minuten, damit die Fühler die Wassertemperatur annehmen. Jetzt miss alle Fühler durch. Die Abweichung zwischen den Fühlern sollte bei +-0,2 °C liegen. Der absolute Wert ist uninteressant. Schon das kochende Wasser hat je nach Höhenlage keine 100 °C. Und auch kleine Abweichungen im abkühlenden Wasserbad sind aufgrund unterschiedlicher Fühlerbauweisen möglich. 
