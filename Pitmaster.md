@@ -1,5 +1,7 @@
 Die Funktionsvielfalt des Pitmasters deiner Nano ist abhängig von der Hardwareversion und der Firmwareversion. Damit du mit deinem WLANThermo einen Lüfter ansteuern kannst, brauchst du zum einen die Hardware-Erweiterung Cuboid sowie eine Firmwareversion von mindestens v0.6.6. Die Ansteuerung eines Servos wiederum erfordert eine Firmwareversion von mindestens v1.0.0. Neuer ist natürlich besser, also falls ein Update angeboten wird (ein gelbes Ausrufezeichen rechts oben im Webinterface) dann erst mal dieses durchführen.
 
+Informationen dazu wie du deinen Aktor (SSR, Lüfter oder Servo) an deine WLANThermo anschließen kannst, findest du in der [Hardwarebeschreibung](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Hardware).
+
 Der Pitmaster der Nano kennt vier Betriebsmodi:
 
 **off**: sollte klar sein. Der Pitmasterausgang wird auf GND gelegt, angeschlossene Aktoren werden abgeschaltet. Ein gestarteter Autotune wird abgebrochen.
