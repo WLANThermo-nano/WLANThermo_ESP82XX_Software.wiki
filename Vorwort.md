@@ -1,6 +1,6 @@
-Das WLANThermo Nano, der digitale Vorsprung für deinen Grillsport.
+Das **WLANThermo Nano**, der digitale Vorsprung für deinen Grillsport.
 
-Mit deinem WLANThermo Nano digitalisierst du deinen Grillprozess auf einfachste Weise und machst ihn zum vernetzten Premium-Grillspaß "Grillen 4.0" von morgen. Also mach dein Grillgerät „Industrie 4.0“-tauglich und hauche ihm cyber-physische Intelligenz ein. Ob Temperaturüberwachung der Speisen von überall oder stundenlanges Halten einer vorgegebenen Temperatur im Garraum, mit deimem WLANThermo optimierst du deinen Garprozesse mit wenigen Handgriffen. 
+Mit deinem WLANThermo Nano digitalisierst du deinen Grillprozess auf einfachste Weise und machst ihn zum vernetzten Premium-Grillspaß **Grillen 4.0** von morgen. Also mach dein Grillgerät „Industrie 4.0“-tauglich und hauche ihm cyber-physische Intelligenz ein. Ob Temperaturüberwachung der Speisen von überall oder stundenlanges Halten einer vorgegebenen Temperatur im Garraum, mit deimem WLANThermo optimierst du deinen Garprozesse mit wenigen Handgriffen. 
 
 Das komplette Projekt steht unter der Creative Commons Lizenz CC-BY-SA und darf benutzt, kopiert und verändert werden, sofern das veränderte Werk unter der gleichen Lizenz weitergegeben wird und die Namen der Urheber genannt werden. Sollte ein Interesse für ein gewerbliches Nutzen bestehen, wird um eine Abklärung mit den Urhebern gebeten.
 
