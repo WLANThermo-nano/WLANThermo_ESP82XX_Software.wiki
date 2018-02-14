@@ -10,5 +10,5 @@ Wir übernehmen keine Haftung für irgendwelche Schäden an Geräten oder Lebens
 
 Viel Spaß beim Grillen wünscht dir dein WLANThermo-Team.
 
-<img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/WLANThermo-nano-Logo-vektor-Scwarz.png" alt="Nano" width="600">
+<img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/orig.jpg" alt="Nano" width="950">
 <br><br/>
