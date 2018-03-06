@@ -19,7 +19,7 @@ Wähle zwischen Celsius und Fahrenheit. Beim Umstellen der Temperatureinhet werd
 Derzeit gibt es nur die Hardwareversion v1.
 
 6. **Schnelldurchlauf**:
-Wird die der Schnelldurchlauf eingeschaltet so werden im Display nur noch die aktiven Kanäle angezeigt, alle inaktiven Kanäle werden ausgeblendet.
+Wird die der Schnelldurchlauf eingeschaltet so werden im Display nur noch die aktiven Kanäle angezeigt, alle inaktiven Kanäle werden ausgeblendet. Im OLED wird der aktivierte Schnelldurchlauf mit einem "F" in der Titelleiste symbolisiert.
 
 7. **automatische Updatesuche**:
 Ist diese Option aktiv wird bei jedem Start der Nano überprüft ob ein Onlineupdate zur Verfügung steht.
