@@ -1,4 +1,4 @@
-Aktuell erfolgt die Bedienung deines WLANThermo auf einem WLAN-fähigen Endgerät über das integrierte Webinterface und nicht über eine App. 
+Die Bedienung deines WLANThermo auf einem WLAN-fähigen Endgerät erfolgt über das integrierte Webinterface und nicht über eine App. 
 
 Der Zugriff auf das Webinterface erfolgt über die aktuelle IP-Adresse deines WLANThermo:
 * befindet sich dein WLANThermo im AP-Modus lautet die IP-Adresse immer: 192.168.66.1
