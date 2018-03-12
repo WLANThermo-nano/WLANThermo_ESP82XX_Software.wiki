@@ -1,12 +1,16 @@
-Hier findest du eine Übersicht und Informationen zur Bedienung deines WLANThermo Nano über das integrierte Webinterface.
+Aktuell erfolgt die Bedienung deines WLANThermo auf einem WLAN-fähigen Endgerät über das integrierte Webinterface und nicht über eine App. 
 
 Der Zugriff auf das Webinterface erfolgt über die aktuelle IP-Adresse deines WLANThermo:
 * befindet sich dein WLANThermo im AP-Modus lautet die IP-Adresse immer: 192.168.66.1
 * ist dein WLANThermo mit deinem Heimnetzwerk verbunden, so erhält es die IP-Adresse von deinem WLAN-Router (Hinweis zum Auslesen der IP über das OLED)
 
-Eine Demo-Webseite zum Erkunden der Funktionen findest du hier: [Demo-Webinterface](http://wlanthermo.de/demo/) 
+Öffnen kannst du das Webinterface in einem beliebigen Browser auf deinem Endgerät, du brauchst also keine zusätzliche Software zu installieren. Die Darstellung des Webinterfaces passt sich dem Endgerät an, sodass es sich auch auf einem Handy gut bedienen lässt. Um einen schnellen Zugriff auf das Webinterface zu erlangen, bietet es sich an, eine Browserverknüpfung auf dem Startbildschirm anzulegen, so lässt sich das Webinterface mit einem Klick öffnen. Mit Hilfe unseres Demo-Webinterfaces kannst du die Funktionalität des Webinterfaces gerne einmal im Vorfeld testen: [Demo-Webinterface](http://wlanthermo.de/demo/) 
 
-Bei Aufruf der IP-Adresse deines WLANThermo öffnet sich das Webinterface in der Home-Ansicht.
+Der einzige Unterschied zu einer App liegt darin, dass bei einem Webinterface keine direkte Push-Benachrichtung am Handy über das Webinterface möglich ist. Dafür kannst du aber externe Benachrichtungsdienste (Telegram, Pushover) in deinem WLANThermo Nano einrichten, über die du dann eine Benachrichtung erhälst. Wie das geht, siehst du [hier](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Push-Notification). Der Vorteil dabei ist, dass du über den externen Dienst die Benachrichtigung auch an verschiedene Endgeräte gleichzeitig schicken kannst.
+
+Zudem ist das Webinterface immer aktuell. Bei einem Update des Systems erhälst du automatisch immer die neuste Version des Webinterfaces sowie der Firmware.
+
+Nun zur Optik: Bei Aufruf der IP-Adresse deines WLANThermo öffnet sich das Webinterface in der Home-Ansicht.
 
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Web%20GUI/Hauptmenue.JPG" alt="Webinterface Hauptansicht" width="700">
 <br><br/>
