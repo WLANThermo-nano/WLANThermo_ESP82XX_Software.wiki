@@ -1,1 +1,19 @@
-Coming soon.
+Seit der v0.8.5 wurden die HTTP API und MQTT API weitesgehend vereinheitlicht. Bisher sind nicht alle Befehle der HTTP API auch in MQTT umgesetzt. Bisher existeren:
+
+Beim Systemstart werden die Systemdaten in einem Settings-JSON über 
+- WLanThermo/status/settings -> [/settings](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/HTTP#settings)
+publiziert. Außerdem werden im ausgewählten Intervall die aktuellen Temperatur- und Pitmasterwerte in einem Data-JSON über
+- WLanThermo/status/data -> [/data](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/HTTP#data)
+gesendet. Das Settings-JSON kann zudem über
+- WLanThermo/get/settings
+abgefragt werden.
+
+Zum Setzen von Daten sind folgende Befehle bisher umgesetzt: 
+
+- WLanThermo/set/channels -> [/setchannels](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/HTTP#setchannels)
+- WLanThermo/set/system -> [/setsystem](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/HTTP#setsystem)
+- WLanThermo/set/pitmaster -> [/setpitmaster](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/HTTP#setpitmaster)
+- WLanThermo/set/pid -> [/setpid](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/HTTP#setpid)
+- WLanThermo/set/iot -> [/setiot](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/HTTP#setiot)
+
+Alle hier verwendeten JSON-Objekte sind Teil des Settings- oder Data-JSON.
