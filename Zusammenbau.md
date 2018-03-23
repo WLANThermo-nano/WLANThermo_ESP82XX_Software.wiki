@@ -11,3 +11,6 @@ Basierend auf einer komplett bestückten Platine (inkl. Magnete und Schrauben) a
 
 **Der harte Weg:**
 Basierend auf einer unbestückten Platine (z.B. aus dem [Verkaufsportal des GSV-Forums](https://www.grillsportverein.de/forum/threads/verkaufsportal-wlan-thermometer-nano.280490/) oder einer Platinenbestellung) werden neben den 3D-Druckteilen und des LiPo-Akkus noch Bauteile von Mouser (siehe [BOM](https://github.com/WLANThermo-nano/WLANThermo_nano_Hardware/tree/master/nano%20v1/bom)) und ein Bauteilkit aus dem Verkaufsportal benötigt. Das Bauteilkit umfasst alle weiteren nicht über Mouser beziehbaren Elektronikteile, um zusätzliche Versandkosten zu sparen. Die Lötarbeiten sind sehr umfangreich und nur für löterfahrene Bastler zu empfehlen. Zudem muss die selbst gelötete Platine mit der aktuellen Firmware selbst installiert werden: [Softwareinstallation](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Softwareinstallation).
+
+<br></br>
+**Wichtiger Hinweis:** Lithium Polymer Batterien, wie sie in der Nano verbaut sind, erfordern stets einen sicheren Umgang. Fehlbehandlung kann zu Explosion, Feuer, Rauchentwicklung und Vergiftungsgefahr führen. Bitte achtet also stets auf einen sachgemäßen Umgang.
