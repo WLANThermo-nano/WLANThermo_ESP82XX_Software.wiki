@@ -1,1 +1,24 @@
-Coming soon.
+Es gibt 2 Möglichkeiten wie ein Softwareupdate des WLANThermo Nano erfolgen kann:
+
+<br></br>
+**1. Klassische Methode über Arduino IDE**
+
+Diese Methode ist etwas aufwendiger funktionier aber auch offline. Wer diesen Weg gehen möchte, findet [hier](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Softwareinstallation) eine ausführliche Beschreibung dazu.
+
+<br></br>
+**2. Online Update über das Webinterface (empfohlene Variante)**
+
+Es besteht auch die Möglichkeit ein Softwareupdate des WLANThermo Nano über das Webinterface zu starten.
+Voraussetzung dafür ist eine funktionierende Internetverbindung. Damit das Update reibungslos abläuft sollte die Nano vor dem Start des Updates in die Nähe des WLAN-Routers gelegt und idealerweise an eine externe Spannungsversorgung angeschlossen werden. Der Updateprozess selbst dauert etwa 5 Minuten.
+
+Wenn eine neue offizielle Softwareversion verfügbar, ist erscheint in der Titelleiste oben rechts ein gelb hinterlegtes Ausrufezeichen. Durch den Klick auf das Icon öffnet sich ein Dialog wobei die installierte und die neue Software Version angezeigt wird. Nach dem Bestätigen startet das WLANThermo Nano sofort mit dem Firmware-Update und danach mit dem Webinterface-Update des Systems. Die Installation erfolgt komplett automatisch.
+
+Darüberhinaus kann auch ein inoffizieller Softwarestand (PreRelease) installiert werden. Hierfür muss im Browser der Befehl "IPdeinerNanoimWLAN/update" ausgeführt werden (sollte für alle Softwareversion ab der v0.6.6 funktionieren). Auf der sich öffnenden Seite muss die gewünschte Version eingetragen werden, dann kann der Updateprozess gestartet werden. Welche Versionen es gibt, kann man im [Github-Projekt](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/releases) einsehen.
+
+Was bei der Installation einer inoffiziellen Softwareversion unbedingt beachten sollte:
+- es handelt sich um PreReleases, also unter umständen Versionen die nicht stabil oder noch mit Bugs versehen sind, auch können bei einem Update auf ein PreRelease eure Einstellungen verloren gehen. 
+- theoretisch kann man mit dieser Funktion auch auf eine Version unterhalb der aktuell installierten Version updaten, wovon aber abzuraten ist, da es passieren kann, dass in einer älteren Version bestimmte Funktionen nicht verfügbar sind und somit nicht mehr auf eine neuere Version geupdatet werden kann, zumindestens nicht online.
+
+Sofern es ein offizielles Release gibt, was also stabil läuft und für alle gedacht ist, so bekommt ihr von eurem WLANThermo automatisch eine Benachrichtung über das Update in Form des gelben Ausrufezeichens in der Titelleiste (sofern die Funktion nicht deaktiviert ist). Ihr verpasst also nichts. Die PreReleases sind lediglich zum Testen neuer Funktionen gedacht. Von Zeit zu Zeit, wenn alle Änderungen stabil laufen, wird von uns ein neues offizielles Release zur Verfügung gestellt.
+
+Das aktuelle offizielle Release ist die v0.8.0. 
