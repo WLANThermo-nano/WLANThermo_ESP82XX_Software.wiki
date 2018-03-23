@@ -174,6 +174,8 @@ Durch das Anwählen des Menüpunktes: ESP8266 Sketch Data Upload startet der Upl
 
 Das wars mit der Installation. Die Nano-Platine vom USB-Port abziehen und neustarten. Durch Verbindung der Nano-Platine mit einem Seriellen Monitor (Baudrate: 115200) kann der Debug-Log beim Betrieb beobachtet werden und falls notwenidig zur Fehlersuche genutzt werden, falls sich einzelne Funktionen auf der Platine nicht aktivieren lassen.
 
+Die weitere Einstellung des WLANThermo Nano erfolgt dann simultan zu bereits fertig installierten Systemen. Siehe hierfür auch die [Quickstart-Anleitung](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/QuickStart).
+
 
 
 
