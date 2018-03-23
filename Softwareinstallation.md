@@ -1,30 +1,9 @@
-Im Folgenden werden die Schritte zur Installation der Software auf eine neue gelötete Nano-Platine aufgeführt.
-
 **Hinweis**: Bei fertigen Platinen / kompletten WLANThermo Nano, die aus dem Entwicklerkreis kommen, ist die Vorbereitung schon erfolgt und muss nicht mehr durchgeführt werden. Ein Update der Software kann bequem über die Online-Updatefunktion erfolgen.
 
-<br><br/>
-### Schritt 1: Installation des USB Treibers
-
-Beim Verbinden der Nano-Platine mit einem PC wird das Gerät erkannt und es muss der USB Treiber installiert werden. Die Erkennung des Device und die automatische Installation kann etwas dauern, also bitte etwas warten bis alles abgeschlossen ist. Sollte das System den Treiber nicht automatisch finden bzw. installieren, muss die Treiberinstallation manuell erfolgen. In diesem Fall erscheint im Gerätemanager folgende Darstellung.
-
-<img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/FT23x%20USB_1x.jpg" alt="Gerätemanager" width="300">
-<br><br/>
-
-Manuelle Installation des benötigten USB Treibers:
-* Die Treiber für das entsprechende Betriebssystem können hier runtergeladen werden: [FTDICHIP]( http://www.ftdichip.com/Drivers/VCP.htm)
- (empfohlen wird die „setup executable“ Version zu nutzen).
-* Nachdem die Datei heruntergeladen und entpackt wurde, kann durch einen Doppelklick auf die .exe-Datei die Installation gestartet werden. Danach bitte den Anweisungen am Bildschirm folgen. Der Vorgang kann einige Zeit dauern.
-
-Wenn die Installation abgeschlossen ist, sollte der Gerätemanager so aussehen:
-
-<img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/FT23x%20USB_2ax.JPG" alt="Gerätemanager" width="300">
-
-<img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/FT23x%20USB_2bx.jpg" alt="Gerätemanager" width="321">
-<br><br/>
-
-Vorausgesetzt die Nano-Platine ist mit dem PC über ein entsprechendes USB Kabel verbunden und die Treiber sind installiert, findet man im Gerätemanager unter dem Punkt _Anschlüsse (COM & LPT)_ den Virtuellen Seriellen Port der für die weiteren Schritte benötigt wird.
-
-Im Beispiel ist das COM6, was sich aber je nach System unterscheidet.
+Im Folgenden werden die Schritte zur Installation der Software auf eine neue gelötete Nano-Platine aufgeführt.
+1. [Installation des USB-Treibers](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/USB-Treiber)
+1. [Vorbereitung zum Flashen des FTDI Device mittels FT Prog](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/FT_Prog)
+1. [Installation der Software mittels Arduino IDE](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Arduino_IDE)
 
 <br><br/>
 ### Schritt 2: Vorbereitung zum Flashen des FTDI Device mittels FT PROG
