@@ -13,6 +13,9 @@ Voraussetzung dafür ist eine funktionierende Internetverbindung. Damit das Upda
 
 Wenn eine neue offizielle Softwareversion verfügbar, ist erscheint in der Titelleiste oben rechts ein gelb hinterlegtes Ausrufezeichen. Durch den Klick auf das Icon öffnet sich ein Dialog wobei die installierte und die neue Software Version angezeigt wird. Nach dem Bestätigen startet das WLANThermo Nano sofort mit dem Firmware-Update und danach mit dem Webinterface-Update des Systems. Die Installation erfolgt komplett automatisch.
 
+<img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Web%20GUI/Statusleiste.png" alt="Webinterface Statusleiste" width="700">
+<br><br/>
+
 Darüberhinaus kann auch ein inoffizieller Softwarestand (PreRelease) installiert werden. Hierfür muss im Browser der Befehl "IPdeinerNanoimWLAN/update" ausgeführt werden (sollte für alle Softwareversion ab der v0.6.6 funktionieren). Auf der sich öffnenden Seite muss die gewünschte Version eingetragen werden, dann kann der Updateprozess gestartet werden. Welche Versionen es gibt, kann man im [Github-Projekt](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/releases) einsehen.
 
 Was bei der Installation einer inoffiziellen Softwareversion unbedingt beachten sollte:
