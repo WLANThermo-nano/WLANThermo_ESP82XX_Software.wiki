@@ -9,14 +9,14 @@ Bereich Session:
 * Serial line: COM6 – hier wird die COM Schnittstelle die im Gerätemanager ausgelesen wurde eingetragen
 * Speed: 115200
 
-<img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/Putty_1x.jpg" alt="PuttySession" width="300">
+<img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/Putty_1x.jpg" alt="PuttySession" width="500">
 <br><br/>
 
 Bereich Terminal:
 * Local echo: Force on
 * Local line editing: Force on
 
-<img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/Putty_3x.jpg" alt="PuttyTerminal" width="300">
+<img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/Putty_3x.jpg" alt="PuttyTerminal" width="500">
 <br><br/>
 
 Werden diese Optionen im Bereich Terminal angewählt, kann man Befehle im Terminalfenster eingeben und der Enter-Taste zur Nano-Platine senden. Welche Befehle zur Verfügung stehen, kann in der Datei c_com.h im Projektordner eingesehen werden.
