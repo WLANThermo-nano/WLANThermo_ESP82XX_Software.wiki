@@ -1,0 +1,5 @@
+An dieser Stelle noch ein kleiner Hinweis zum Einbau der gelöteten Nano-Platine ins Gehäuse.
+
+Bevor das OLED an die Nano-Platine angelötet wird, muss die Kunststoffleiste an der Pinleiste des OLED entfernt werden. Am besten lötet man das OLED auch erst dann an der Platine fest, wenn diese bereits programmiert ist und alles ins Gehäuse eingebaut ist. Also als erstes OLED ins Gehäuse einlegen (eventuell die Haltepins vom Gehäusedeckel etwas bearbeiten), dann die bestückte Nano-Platine über die Pins setzen, im Gehäuse festschrauben und dann erst die OLED-Pins mit der Platine verlöten. Am Ende die Pins einkürzen, ansonsten passen die Gehäusehälften bei eingelegter Batterie nicht zusammen.
+
+Zum Testen der Software nach der Programmierung der Platine kann das OLED getestet werden, indem man die Pinleiste einfach in den Lötpins leicht schräg stellt. So kann sicher gestellt werden, dass das OLED auch funktioniert. Zudem ist es deutlich einfacher Korrekturen an der Platine durchzuführen, wenn das OLED noch nicht verbaut ist, falls sich die Platine nicht direkt programmieren lässt.
