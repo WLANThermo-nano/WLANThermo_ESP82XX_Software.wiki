@@ -12,12 +12,12 @@ Es muss die komplette Installation inklusiv der Treiber durchgeführt werden.
 <br><br/>
 **Punkt 2: ESP8285 / ESP8266 - Core installieren**
 
-Arduino IDE starten und im Menü-Pfad: Datei => Voreinstellungen => Zusätzliche Boardverwalter-URLs
+Arduino IDE starten und im Menü-Pfad: **Datei => Voreinstellungen => Zusätzliche Boardverwalter-URLs**
 folgende Adresse eintragen: 
 
 http://arduino.esp8266.com/stable/package_esp8266com_index.json
 
-Als nächstes den Boardverwalter öffnen: Werkzeuge => Board => Boardverwalter.
+Als nächstes den Boardverwalter öffnen: **Werkzeuge => Board => Boardverwalter**.
 Nach „esp8266“ suchen. Nach einem Klick in das Fenster "esp8266 by ESP8266 Community" erscheint die Auswahl der zu installierenden Version (2.3.0) und der Button zur Installation. Die Installation kann einige Zeit dauern.
 
 <br><br/>
@@ -30,7 +30,7 @@ Die Datei **boards.txt** findet man in folgendem Verzeichnis:
 
 _C:\Users\_installuser_\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.3.0
 
-Sollte es noch nicht geschehen sein, müssen die ausgeblendeten Dateien und Ordner erstmal sichtbar gemacht werden um die Datei sehen zu können: Organisieren => Ordner und Suchoptionen => Ansicht
+Sollte es noch nicht geschehen sein, müssen die ausgeblendeten Dateien und Ordner erstmal sichtbar gemacht werden um die Datei sehen zu können: **Organisieren => Ordner und Suchoptionen => Ansicht**
 
 Die Datei öffnen (z.B. mit Notepad++), den Bereich esp8285 suchen und folgende Zeilen einfügen:
 
@@ -63,16 +63,16 @@ Die Library kann hier heruntergeladen werden: [Link](https://github.com/PaulStof
 
 Nach dem Entpacken des Files muss der Ordner nach „Time“ umbenannt und in den folgenden Ordner kopiert werden:
 
-
+_C:\Users\_installuser_\Documents\Arduino\libraries
 
 Alternativ kann man die libraries in diesem Pfad ablegen:
 
 _C:\Program Files (x86)_\Arduino\libraries
 
 <br><br/>
-**Punkt 6: ArduinoJson - Libary einbinden **
+**Punkt 6: ArduinoJson - Libary einbinden**
 
-Bibliothekenverwalter öffnen: Sketch => Bibliothek einbinden => Bibliotheken verwalten
+Bibliothekenverwalter öffnen: **Sketch => Bibliothek einbinden => Bibliotheken verwalten**.
 Nach „ArduinoJson“ suchen und installieren.
 
 <br><br/>
@@ -108,7 +108,7 @@ Nach dem Kopieren muss Arduino IDE neu gestartet werden.
 
 Im folgenden Verzeichnis findet man die Datei „time.h“:
 
-C:\Users\_installuser\AppData\Local\Arduino15\packages\esp8266\tools\xtensa-lx106-elf-gcc\1.20.0-26-gb404fb9-2\xtensa-lx106-elf\include
+_C:\Users\_installuser_\AppData\Local\Arduino15\packages\esp8266\tools\xtensa-lx106-elf-gcc\1.20.0-26-gb404fb9-2\xtensa-lx106-elf\include
 
 Die Datei „time.h“ muss einmal kopiert und diese Kopie dann nach „_time.h“ umbenannt werden. In zweiten Schritt muss man im Verzeichnis 1 oder Verzeichnis 2, je nachdem wo man die library ESPAsyncWebServer installiert hat, die Datei WebHandlerImpl.h editieren.
 
