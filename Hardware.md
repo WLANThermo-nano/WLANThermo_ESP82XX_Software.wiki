@@ -47,11 +47,7 @@ Empfehlung: 100K (grauer Stecker, Einstellung "iGrill2", auch Doppelfühler) ode
 Es funktionieren aber auch super original NTC-Fühler von: Maverick, Fantast (alt und neu), Perfektion, iGrill, ODC, Weber6743, ET-73 und 100K6A1B.
 PT100- und PT1000-Fühler funktionieren nicht in der Grundausstattung. PT100 sind aufgrund des hohen Messstroms für den Akkubetrieb zudem nicht sinnvoll. Hinweis: PT100 ist nicht das selbe wie NTC 100K, hierbei handelt es sich um komplett unterschiedliche Fühlertypen. Die 100 bei PT100 steht zudem für 100 Ohm und beim NTC 100K für 100 kOhm. Das gleiche gilt für PT1000 und NTC 1000K.
 
-**Zusammenbauvarianten für Selbstbauer**:
-
-* Der schnelle Weg: Basierend auf einer komplett bestückten Platine (inkl. Magnete und Schrauben) aus dem Verkaufsportal werden lediglich noch die 3D-Druckteile (Boden, Deckel und Batterieschutz) und eine LiPo-Batterie (Modell LiPo 504050 mit 1500 mAh) benötigt. Die Lötarbeiten sowie die benötigten Löterfahrungen sind minimal.
-* Der harte Weg: Basierend auf einer unbestückten Platine aus dem Verkaufsportal oder einer Platinenbestellung werden neben den 3D-Druckteilen und derLiPo-Batterie noch Bauteile von Mouser (siehe Mouser-Warenkorb) und ein Bauteilkit aus dem Verkaufsportal benötigt. Das Bauteilkit fasst alle weiteren nicht über Mouser beziehbaren Elektronikteile zusammen, um zusätzliche Versandkosten zu sparen. Die Lötarbeiten sind sehr umfangreich und nur für löterfahrene Bastler zu empfehlen.
-
+**Zusammenbauvarianten für Selbstbauer**: [Link](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Zusammenbau)
 
 **Pitmaster**:
 Mit dem Pitmaster des WLANThermo Nano v1 können 3 verschieden Aktortypen angesteuert werden: SSR,12V-Lüfter oder Servo (Servo ab Firmwareversion v1.0.0). Der Anschluss der Aktortypen erfolgt über die Pitmaster-Buchse (3,5x1,3mm Hohlbuchse) an der rechten Seite des Thermometers. Über die Buchse wird GND und das Pitmaster-Steuersignal (5V PWM = DATA) übertragen. Das Steuersignal darf maximal mit 40 mA belastet werden. Die folgende Abbildung zeigt, wie die unterschiedlichen Aktortypen angeschlossen werden.
