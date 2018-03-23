@@ -22,7 +22,7 @@ Das Webinterface teilt sich in die folgenden drei Bereiche:
 * Menüleiste
 * Anzeigefeld
 
-Die **Statusleiste** befindet sich im oberen Bereich des Webinterfaces. In der Statusleiste werden Informationen zum Hostnamen, zum Ladezustand des integrierten Akkus, zum WLAN-Empfang und zu anstehenden Updates angezeigt.
+Die **Statusleiste** befindet sich im oberen Bereich des Webinterfaces. In der Statusleiste werden Informationen zum Hostnamen, zum Ladezustand des integrierten Akkus, zum WLAN-Empfang und zu anstehenden [Updates](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Update) angezeigt.
 
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Web%20GUI/Statusleiste.png" alt="Webinterface Statusleiste" width="700">
 <br><br/>
