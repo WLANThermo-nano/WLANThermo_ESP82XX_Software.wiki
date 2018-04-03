@@ -18,7 +18,7 @@ Wenn eine neue offizielle Softwareversion verfügbar, ist erscheint in der Titel
 
 Durch den Klick auf das Icon öffnet sich ein Dialog wobei die installierte und die neue Software Version angezeigt wird. Nach dem Bestätigen startet das WLANThermo Nano sofort mit dem Firmware-Update und danach mit dem Webinterface-Update des Systems. Die Installation erfolgt komplett automatisch.
 
-Darüberhinaus kann auch ein inoffizieller Softwarestand (PreRelease) installiert werden. Hierfür muss im Browser der Befehl "IPdeinerNanoimWLAN/update" ausgeführt werden (sollte für alle Softwareversion ab der v0.6.6 funktionieren). Auf der sich öffnenden Seite muss die gewünschte Version eingetragen werden, dann kann der Updateprozess gestartet werden. Welche Versionen es gibt, kann man im [Github-Projekt](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/releases) einsehen.
+Darüberhinaus kann die Online-Update-Funktion auch manuell gestartet werden. Hierfür muss im Browser der Befehl "IPdeinerNanoimWLAN/update" ausgeführt werden (sollte für alle Softwareversion ab der v0.6.6 funktionieren). Auf der sich öffnenden Seite muss die gewünschte Version eingetragen werden, dann kann der Updateprozess gestartet werden. Welche Versionen es gibt, kann man im [Github-Projekt](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/releases) einsehen. Über diese Möglichkeit können auch inoffizielle Softwarestände (PreRelease) installiert werden.
 
 Was bei der Installation einer inoffiziellen Softwareversion unbedingt beachten sollte:
 - es handelt sich um PreReleases, also unter umständen Versionen die nicht stabil oder noch mit Bugs versehen sind, auch können bei einem Update auf ein PreRelease eure Einstellungen verloren gehen. 
@@ -26,4 +26,4 @@ Was bei der Installation einer inoffiziellen Softwareversion unbedingt beachten 
 
 Sofern es ein offizielles Release gibt, was also stabil läuft und für alle gedacht ist, so bekommt ihr von eurem WLANThermo automatisch eine Benachrichtung über das Update in Form des gelben Ausrufezeichens in der Titelleiste (sofern die Funktion nicht deaktiviert ist). Ihr verpasst also nichts. Die PreReleases sind lediglich zum Testen neuer Funktionen gedacht. Von Zeit zu Zeit, wenn alle Änderungen stabil laufen, wird von uns ein neues offizielles Release zur Verfügung gestellt.
 
-Das aktuelle offizielle Release ist die v0.8.0. 
+Das aktuelle offizielle Release ist die v0.9.9. 
