@@ -1,3 +1,5 @@
+Wie finde ich heraus, welche Software auf meinem WLANThermo Nano aktuell installiert ist: [Link](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Softwarestand).
+
 Es gibt 2 Möglichkeiten wie ein Softwareupdate des WLANThermo Nano erfolgen kann:
 
 <br></br>
