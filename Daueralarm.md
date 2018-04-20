@@ -13,7 +13,7 @@ Als erstes wird ein Thingspeak-Account benötigt. Hierfür legst du unter www.th
 <br></br>
 **Punkt 2: In Thingspeak einen Channel erstellen**
 
-Nun erstellst du unter Channels/MyChannels über den Button "New Channel" einen neuen Channel. Gib dem Channel einen Namen. Je nach dem welche der 8 Messkanäle einen dauerhaften Alarm erzeugen sollen, wählst du unter Field 1 bis Field 8 die entsprechenden Felder passend zur Kanalnummer aus. Mehr musst du im Formular nicht eintragen. Ganz unten den Channel speichern in dem du auf das Feld "Save Channel" drückst.
+Nun erstellst du auf der Thingspeak-Homepage unter Channels/MyChannels über den Button "New Channel" einen neuen Channel. Gib dem Channel einen Namen. Je nach dem welche der 8 Messkanäle einen dauerhaften Alarm erzeugen sollen, wählst du unter Field 1 bis Field 8 die entsprechenden Felder passend zur Kanalnummer aus. Mehr musst du im Formular nicht eintragen. Ganz unten den Channel speichern in dem du auf das Feld "Save Channel" drückst.
 
 <br></br>
 **Punkt 3: Write API Key und Channel ID auslesen und im Webinterface eintragen**
