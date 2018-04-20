@@ -1,4 +1,4 @@
-Hier findest du eine Antwort auf die Frage: Wie kann ich bei einer Temperaturüberschreitung einen dauerhaften Alarm erzeugen, sodass ich sicher aus dem Schlaf geweckt werde?
+Hier findest du eine Antwort auf die Frage: Wie kann ich bei einer Temperaturüberschreitung einen dauerhaften Alarm über den Telegram Bot erzeugen, sodass ich sicher aus dem Schlaf geweckt werde?
 
 **Hinweis:** Diese Methode erstellt einen wirklich dauerhaften Alarm. Die einzige Möglichkeit ihn abzuschalten besteht darin, das Senden von Daten an Thingspeak über das Webinterface zu unterbrechen.
 
