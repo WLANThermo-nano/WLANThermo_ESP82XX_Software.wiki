@@ -67,13 +67,13 @@ _Test Frequency:_ On Data Insertion (damit wir die Intervallfunktion am Nano nut
 
 _Condition:_ If Channel -> hier wählst du den unter Punkt 2 erstellten Channel aus
 
-_field _-> hier wählst du den Messkanal für den Alarm aus
+_field_-> hier wählst du den Messkanal für den Alarm aus
 
 _is greater than_ -> für eine obere Temperaturgrenze oder _is less than_ -> für untere Temperaturgrenze
 
 und darunter trägst du die Grenztemperatur ein, z.B. 120
 
-_Action:_ _ThingHTTP_ und wähle den unter Punkt 6 erstellten ThingHTTP aus
+_Action:_ ThingHTTP und wähle den unter Punkt 6 erstellten ThingHTTP aus
 
 _Options:_ Run action each time condition is met (damit du bei jedem Intervall eine Benachrichtigung erhälst, sofern der React ausgelöst wird)
 
