@@ -1,4 +1,4 @@
-Deine Nano verfügt über eine eigene Schnittstelle zur Sendung einer Alarm-Benachrichtigung auf deine mobiles Endgerät bei einem Kanalalarm entweder über den Messaging-Dienst [Telegram](https://telegram.org/) (kostenlos) oder den Notification-Dienst [pushover](https://pushover.net/) (kostenpflichtig).
+Deine Nano verfügt über eine eigene Schnittstelle zur Sendung einer Alarm-Benachrichtigung auf dein mobiles Endgerät bei einem Kanalalarm entweder über den Messanger [Telegram](https://telegram.org/) (kostenlos) oder den Notification-Dienst [pushover](https://pushover.net/) (kostenpflichtig).
 
 Erfordert die Aktivierung der Push-Benachrichtigung in den [Kanal-Einstellungen](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Kanal-Einstellungen), Internetzugriff sowie einen Account beim jeweiligen externen Benachrichtigungs-Dienst. Folgende Daten werden vom Dienst benötigt:
 
@@ -24,6 +24,8 @@ ChatID (9 Zeichen): 256288665
 
 API Token (30 Zeichen): am7hrgkizhxbz89411y17kzo5w59jj   
 User Key (30 Zeichen):  uxg4kym3shnhwjnz3ft5min2cwwest
+
+Hinweis: in der aktuellen Softwareversion v0.9.9 wird pro Temperaturüberschreitung nur einmal ein Benachrichtigung versendet. In den kommenden Softwareversionen wird es eine Erweiterung um einen Sendeintervall geben. Bis dahin, kannst du dir über einen Thingspeak-Workaround einen eigenen [Notfallalarm](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Notfallalarm) einrichten, der bei einer Temperaturüberschreitung dauerhaft Nachrichten versendet und dich somit sicher aus dem Schlaf weckt.
 
 
 
