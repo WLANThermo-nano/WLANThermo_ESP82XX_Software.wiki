@@ -1,5 +1,7 @@
 Um eine serielle Verbindung zur Nano-Platine kann entweder der in der Arduino IDE verbaute Serielle Monitor oder z.B. das externe Programm PUTTY genutzt werden. Für die Verbindung muss in beiden Fällen eine Baudrate von 115200 gewählt werden.
 
+Wenn noch nicht geschehen, wird bei der ersten Verbindung vermutlich der Treiber des auf der Nano verbauten USB-Devices benötigt. Infos dazu findest du [hier](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/USB-Treiber).
+
 Das Programm PUTTY kann hier runtergeladen werden: [Putty](http://www.putty.org/)
 
 Folgende Einstellungen sind in Putty vorzunehmen.
