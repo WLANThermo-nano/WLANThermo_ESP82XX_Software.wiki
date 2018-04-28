@@ -6,5 +6,5 @@ Hier findest du eine kurze Anleitung, wie du ein Software-Update mit Hilfe des F
 1. Dann wählst du die Firmware "nano_v0.9.9.bin" über den Button mit den ... aus, liegt im entpackten Ordner
 1. Jetzt "Flashing"-Button drücken
 1. Wenn alles richtig verbunden ist, sollte im Dialogfeld nun ein Fortschrittsverlauf zu sehen sein, der mit einem "Done!" endet.
-1. Schritt 4 - 6 wiederholen, aber dieses mal den Haken bei "SPIFFS" setzen und als File "spiffs_v0.9.9.bin" auswählen.
+1. Schritte 4 - 6 wiederholen, aber dieses mal den Haken bei "SPIFFS" setzen und als File "spiffs_v0.9.9.bin" auswählen.
 1. Wenn das Update installiert ist, dein Nano vom USB-Port abziehen und wieder anstecken, nun sollte es mit der neuen Software-Version laufen.
