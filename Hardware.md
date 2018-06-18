@@ -32,9 +32,6 @@ Der WLANThermo-Tradition folgend, handelt es sich beim WLANThermo Nano (im Foto 
 **BOM**:
 [Link](https://github.com/WLANThermo-nano/WLANThermo_nano_Hardware/tree/master/nano%20v1/bom)
 
-**Mouser-Warenkorb**:
-[Link](https://www.mouser.de/ProjectManager/ProjectDetail.aspx?AccessID=e58a7cc68f)
-
 **Gehäuse zum selber drucken**:
 [gesteckt](https://www.thingiverse.com/thing:2375923)
 [geschraubt](https://www.thingiverse.com/thing:2581945)
@@ -82,9 +79,6 @@ Gerber-Dateien Pitmaster-Erweiterung "Cuboid":
 
 BOM "Cuboid":
 [Link](https://github.com/WLANThermo-nano/WLANThermo_nano_Hardware/tree/master/cuboid%20v1/bom)
-
-Mouser-Warenkorb "Cuboid":
-[Link](https://www.mouser.de/ProjectManager/ProjectDetail.aspx?AccessID=9aee57138e)
 
 Gehäuse "Cuboid":
 [geschraubt](https://www.thingiverse.com/thing:2581835)
