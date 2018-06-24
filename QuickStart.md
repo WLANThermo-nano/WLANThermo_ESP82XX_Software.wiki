@@ -11,4 +11,4 @@ Beim Erwerb eines Komplettsystems empfehlen sich folgende erste Schritte nach de
 
 1. Einstellungen am WLANThermo Nano können sowohl am Device über die beiden Bedienbuttons und der Anzeige am OLED wie auch über das Webinterface durchgeführt werden. Für die Bearbeitung im Webinterface werden ein Benutzername und ein Passwort beim Speichern der Änderungen verlangt. Bei Auslieferung entspricht dies in beiden Fällen dem Wort "admin".
 
-1. Weitere Informatione zu den Funktionen und der Bedienung des WLANThermo Nano sind hier zu finden.
+1. Weitere Informatione zu den Funktionen und der Bedienung des WLANThermo Nano sind hier im [Wiki](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/) oder im [WLANThermo Forum](https://forum.wlanthermo.de) zu finden.
