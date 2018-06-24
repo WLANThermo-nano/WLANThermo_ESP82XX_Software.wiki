@@ -8,6 +8,8 @@ Die Basis des Projekts bildet ein ESP8285, das Herz des WLANThermos. Du kannst m
 
 Wir übernehmen keine Haftung für irgendwelche Schäden an Geräten oder Lebensmittel. Die Benutzung ist ausschließlich auf eigene Gefahr!
 
+Du hast die Idee, wie man das WLANThermo noch besser machen kann? Dann schaue doch mal in unserem Forum vorbei und diskutiere aktiv deine Vorschläge mit anderen WLANThermo-Usern und dem Entwicklerteam. Oder berichte anderen Interessierten über deine aktuellen Erfahrungen und spannenden Grill-Sessions mit deinem WLANThermo. Komm vorbei, du bist herzlich willkommen: https://forum.wlanthermo.de
+
 Viel Spaß beim Grillen wünscht dir dein WLANThermo-Team.
 
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/orig.jpg" alt="Nano" width="950">
