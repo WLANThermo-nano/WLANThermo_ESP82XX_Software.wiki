@@ -37,7 +37,7 @@ Wenn alles bereit ist, kann die Firmware mit folgendem Terminal-Befehl installie
 
 _python esptool.py --baud 115200 --port COMxx write_flash -fm dout 0x00000 nano_vx.x.x.bin 0xCB000 spiffs_vx.x.x.bin_
 
-Bitte entsprechend den COM-Port anpassen und die Bezeichnung der aktuellen Dateien. Der Befehl kann dann z.B. so aussehen:
+Bitte entsprechend den COM-Port anpassen und die Bezeichnung der aktuellen Dateien. Der Befehl kann dann z. B. so aussehen:
 
 _python esptool.py --baud 115200 --port COM30 write_flash -fm dout 0x00000 nano_v0.9.10.bin 0xCB000 spiffs_v0.9.10.bin_
 
@@ -46,7 +46,7 @@ Nach dem Aufruf der Funktion sollte im Terminal ein Upload der Firmware mit Fort
 <br><br/>
 **Punkt 4: Nano starten**
 
-Das wars mit der Installation. Die Nano-Platine vom USB-Port abziehen und neustarten. Durch Verbindung der Nano-Platine mit einem Seriellen Monitor (Baudrate: 115200) kann der Debug-Log beim Betrieb beobachtet werden und falls notwenidig zur Fehlersuche genutzt werden, falls sich einzelne Funktionen auf der Platine nicht aktivieren lassen.
+Das wars mit der Installation. Die Nano-Platine vom USB-Port abziehen und neustarten. Durch Verbindung der Nano-Platine mit einem Seriellen Monitor (Baudrate: 115200) kann der Debug-Log beim Betrieb beobachtet werden und falls notwendig zur Fehlersuche genutzt werden, falls sich einzelne Funktionen auf der Platine nicht aktivieren lassen.
 
 Die weitere Einstellung des WLANThermo Nano erfolgt dann simultan zu bereits fertig installierten Systemen. Siehe hierfür auch die [Quickstart-Anleitung](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/QuickStart).
 
