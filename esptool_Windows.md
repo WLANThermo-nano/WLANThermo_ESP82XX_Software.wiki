@@ -8,7 +8,7 @@ Falls nicht schon vorhanden, die letzte Version von [Python 2.7](https://www.pyt
 <br><br/>
 **Punkt 2: esptool installieren**
 
-Zuerst einen Ordner „Nano“ im Ordner „Downloads“ erstellen. Danach ein Terminal öffnen (Eingabeaufforderung) und in den Ordner "Nano" wechseln:
+Einen Ordner „Nano“ im Ordner „Downloads“ erstellen. Danach ein Terminal öffnen (Eingabeaufforderung) und in den Ordner "Nano" wechseln:
 
 _cd Downloads\Nano_
 
@@ -31,7 +31,7 @@ Die beiden Firmware-Dateien fürs Nano von [GitHub](https://github.com/WLANTherm
 
 Die zu flashende Nano-Platine über ein USB Kabel am PC anschließen. Wenn das USB-Device erkannt wurde, kann im Gerätemanager die entsprechende COM-Schnittstelle ausgelesen werden.
 
-Hinweis: Voraussetzung dafür ist, dass der USB-Treiber schon installiert wurde ([Schritt 1](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/USB-Treiber)) und der FTDI bereits geflashed wurden ([Schritt 2](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/FT_Prog)). Zudem sollte vor dem ersten Flashen des ESP der [AT-Test] in einem Seriellen Monitor überprüft werden, um sicherzustellen, dass eine Verbindung zum ESP besteht.
+**Hinweis:** Voraussetzung dafür ist, dass der USB-Treiber schon installiert wurde ([Schritt 1](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/USB-Treiber)) und der FTDI bereits geflashed wurden ([Schritt 2](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/FT_Prog)). Zudem sollte vor dem ersten Flashen des ESP der [AT-Test] in einem Seriellen Monitor überprüft werden, um sicherzustellen, dass eine Verbindung zum ESP besteht.
 
 Wenn alles bereit ist, kann die Firmware mit folgendem Terminal-Befehl installiert werden:
 
