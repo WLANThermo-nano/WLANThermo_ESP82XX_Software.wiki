@@ -1,4 +1,4 @@
-### Schritt 3: Installation der Software mittels esptool
+### Schritt 4: Installation der Software mittels esptool
 
 Im folgenden Abschnitt ist die Installation der Firmware mittels esptool in einem Terminal (Eingabeaufforderung) beschrieben. Die Vorgehensweise unterscheidet sich zwischen einem Windows PC und einem Mac leicht. 
 
