@@ -7,12 +7,16 @@ Die Aktivierung des Nano Cloud Services erfolgt über das Setzen der Checkbox im
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Web%20GUI/Nano%20Cloud.png" alt="Einstellungen Nano Cloud" width="700">
 <br><br/>
 
-Wie sieht die Nano Cloud aus: Zu sehen ist die Startseite des normalen Webinterfaces, allerdings besteht nur ein Lesezugriff. Es besteht nicht die Möglichkeit etwas an den Einstellungen zu ändern. Daher umfasst die Menüleiste auch nur zwei Einträge. Unterhalb der Kanalfelder, die die Temperaturen und Grenzwerte der Kanäle anzeigen, befindet sich der Graph. Angezeigt werden die 8 Kanäle, die Solltemperatur des Pitmasters und der Pitmaster - sofern aktiviert. Einzelne Kanäle können über die Legende deaktiviert und auch wieder aktiviert werden. In der Kopfzeile wird angezeigt, wann das letzte Mal von eurer Nano an die Nano Cloud gesendet wurde.
+Wie sieht die Nano Cloud aus? Zu sehen ist die Startseite des normalen Webinterfaces, allerdings besteht nur ein Lesezugriff. Es besteht nicht die Möglichkeit etwas an den Einstellungen zu ändern. Daher umfasst die Menüleiste auch nur zwei Einträge. Unterhalb der Kanalfelder, die die Temperaturen und Grenzwerte der Kanäle anzeigen, befindet sich der Graph. Angezeigt werden die 8 Kanäle, die Solltemperatur des Pitmasters und der Pitmaster - sofern aktiviert. Einzelne Kanäle können über die Legende deaktiviert und auch wieder aktiviert werden. In der Kopfzeile wird angezeigt, wann das letzte Mal von eurer Nano an die Nano Cloud gesendet wurde.
+
+**Achtung:** Der Graph wird nur dann unterhalb der Temperaturkacheln angezeigt, wenn er von der Breite her ins Display passt. Am Handy/Smartphone daher das Display quer drehen, um den Graphen anzeigen zu lassen.
 
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Web%20GUI/Cloud%20Graph.png" alt="Nano Cloud Graph" width="700">
 <br><br/>
 
 Dargestellt werden neben den gespeicherten Temperaturwerten auch die Pitmasteraktivitäten. Über die im Titel dargestellte Legende können einzelne Kanäle ausgeblendet werden.
+
+Für die Aufzeichnung eines neuen Temperaturverlaufs einfach einen neuen Token im erzeugen und ab sofort den neuen Token-Link für die Cloud nutzen.
 
 Vorteile des Nano Cloud Services:
 * Mit Hilfe der Nano Cloud ist es möglich die aktuellen Temperaturen auf einen Blick einzusehen und Temperaturverläufe aller Kanäle und die Pitmasteraktivitäten gebündelt in einem Graphen zu beobachten, auch außerhalb des eigenen WLAN-Netzes. Bisher ging das nur mittels der Einbindung des ThingSpeak-Dienstes. Allerdings können in ThingSpeak immer nur einzelne Temperaturkurven angezeigt werden. 
