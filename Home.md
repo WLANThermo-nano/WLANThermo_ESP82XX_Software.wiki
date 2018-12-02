@@ -1,4 +1,4 @@
-Welcome to the WLANThermo Nano wiki!
+Wilkommen zum WLANThermo Nano Wiki! Hier findest du alle Information rund um die Bedienung des WLANThermo Nano sowie eine detailierte Beschreibung seiner Funktionen. Weitere Informationen findest du in unserem Forum unter https://forum.wlanthermo.de
 
 **Inhaltsverzeichnis**
 
