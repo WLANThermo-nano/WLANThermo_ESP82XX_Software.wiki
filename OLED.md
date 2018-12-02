@@ -42,7 +42,8 @@ Messkanäle die nicht in Verwendung sind, werden mit dem Schlüsselwort OFF geke
    * 14% = Pitmasterwert
 
 3. Schnelllauf Ein / Aus<br>
-Wenn der Schnelllauf in den [Systemeinstellungen](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/System-Einstellungen) aktiviert wird, werden alle Kanäle, die inaktiv sind, ausgeblendet. Bei Tastendruck wird nur noch zwischen den aktiven Kanälen navigiert. Ein aktivierter Schnelllauf wird mit dem Buchstaben F symbolisiert.
+Bei aktiviertem Schnelllauf werden alle Kanäle, die inaktiv sind, ausgeblendet. Bei einem Tastendruck (vorwärts) wird nur noch zwischen den aktiven Kanälen navigiert. Ein aktivierter Schnelllauf wird mit dem Buchstaben F symbolisiert.
+**HINWEIS:** ab der Softwareversion v1.0.1 ist diese Funktion fest integriert und wird daher nicht mehr über ein Symbol im OLED gekennzeichnet.
 
 4. Anzeige der Signalstärke das WLAN-Signals.
 
