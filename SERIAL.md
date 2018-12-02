@@ -7,8 +7,5 @@ Hinweis: Diese Befehle gelten ab der Version v0.8.0
 * update
 * data
 * settings
-* clearwifi
-* stopwifi
 * configreset
-* piepser
 * restart
