@@ -20,7 +20,7 @@ Derzeit gibt es nur die Hardwareversion v1.
 
 6. **Schnelldurchlauf**:
 Wird die der Schnelldurchlauf eingeschaltet so werden im Display nur noch die aktiven Kanäle angezeigt (beim vorwärtes Durchlaufen der Kanäle), alle inaktiven Kanäle werden ausgeblendet.
-HINWEIS: ab der Softwarefunktion v1.0.1 ist diese Funktion fest integriert und kann daher nicht deaktiviert werden. Beim rückwärts Durchlaufen der Kanäle werden weiterhin alle Kanäle angezeigt, sodass auch inaktive Kanäle bearbeitet werden können.
+**HINWEIS**: ab der Softwarefunktion v1.0.1 ist diese Funktion fest integriert und kann daher nicht deaktiviert werden. Beim rückwärts Durchlaufen der Kanäle werden weiterhin alle Kanäle angezeigt, sodass auch inaktive Kanäle bearbeitet werden können.
 
 7. **automatische Updatesuche**:
 Ist diese Option aktiv wird bei jedem Start der Nano überprüft ob ein Onlineupdate zur Verfügung steht.
