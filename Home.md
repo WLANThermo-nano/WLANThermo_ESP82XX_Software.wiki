@@ -10,7 +10,6 @@ Welcome to the WLANThermo Nano wiki!
    * [WLAN](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/WLAN)
    * [Pitmaster](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Pitmaster)    
    * [Nano Cloud Service](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Nano-Cloud-Service)
-   * [Thingspeak](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Thingspeak)
    * [Private MQTT](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Private-MQTT)
    * [Push Notification](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Push-Notification) 
    * [Online Update](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Update)
