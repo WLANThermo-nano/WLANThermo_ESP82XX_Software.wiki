@@ -2,7 +2,7 @@ Die Funktionsvielfalt des Pitmasters deiner Nano ist abhängig von der Hardwarev
 
 Informationen dazu wie du deinen Aktor (SSR, Lüfter oder Servo) an deine WLANThermo anschließen kannst, findest du in der [Hardwarebeschreibung](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Hardware).
 
-Der Pitmaster der Nano kennt vier Betriebsmodi:
+Der Pitmaster der Nano kennt drei Betriebsmodi:
 
 **off**: sollte klar sein. Der Pitmasterausgang wird auf GND gelegt, angeschlossene Aktoren werden abgeschaltet. Ein gestarteter Autotune wird abgebrochen.
 
@@ -44,12 +44,13 @@ Der Modus "manual" wird über einen Neustart des WLANThermo aufrechterhalten. De
 
 Der Modus "auto" wird über einen Neustart des WLANThermo aufrechterhalten. Der Pitmaster muss also aktiv beendet werden, damit er seine Arbeit einstellt.
 
+Ältere Softwareversionen, unter v1.0.1, besitzen noch einen weiteren vierten Modi. In den neueren Softwareversionen wurde diese Version in den "auto" Modus integriert.
 **autotune**: Dein WLANThermo kann sich die PID-Werte eines Systems auch selbstständig berechnen. Allerdings muss das System dafür vorbereitet sein. Zum einen sollten die DC-Werte des Aktors bekannt und im Profil eingestellt sein. Zum anderen sollte das System auf Regelbarkeit getestet sein. 
 PID-Werte werden im Modus "autotune" im Profil nicht angezeigt, diese werden ja erst berechnet. 
 
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Web%20GUI/Pitmaster-autotune.png" alt="Pitmaster:autotune" width="700">
 <br><br/>
 
-Als Solltemperatur sollte eine Temperatur gewählt werden, die recht mittig im späteren Betriebstemperaturbereich liegt. Des Weiteren sollte das Sportgerät bereits gezündet worden sein, es sollte aber noch nicht auf Solltemperatur sein. Bei einem Holzkohlegrill sollte die Glut aber soweit ausgebildet sein, dass sie einen Eingriff des Lüfters auch aushält. Ist soweit alles vorbereitet kann der Autotune-Prozess gestartet werden. Je nach System kann der ein paar Minuten oder aber auch Stunden dauern. Der Start des Autotune wird auf dem OLED mit einen Hinweis dokumentiert. Ist dieser bestätigt wird zusätzlich zum Temperaturwert ein "A" angezeigt. Anhand der Numer (0-5) dahinter, kann man sehen, in welchem Zyklus sich der Autotune befindet. Der Autotune führt 5 Zyklen durch. Beim ersten Zyklus (0) wird versucht von der aktuellen Temperatur (meist Umgebungstemperatur beim Start des Sportgeräts) die Solltemperatur so schnell wie möglich zu erreichen. Aus diesem Zyklus werden später die K_a-Werte berechnet. Ist die Solltemperatur überschritten, führt der Autotune-Prozess vier weitere Zyklen (1-5) um die Solltemperatur aus, dabei werden die K-Werte stetig verbessert. Ist der Autotune beendet, erscheint wieder ein Hinweis auf dem OLED und die berechneten K-Werte werden ins Profil gespeichert. Ansehen kann man sie sich, wenn man den Modus "auto" auswählt und sich das gewählte Profil ansieht. Sollte warum auch immer die Solltemperatur innerhalb von 1h nicht erreicht werden können, so bricht der Autotune-Prozess ab (Hinweis im OLED, es wird nicht gepeichert). Auch bei Überschreiten der Solltemperatur um 40°C wird abgebrochen oder wenn kein Fühler am ausgewählten Kanal angesteckt ist. Ansonsten kann man auch manuell abbrechen, indem ein anderer Modi ausgewählt und gespeichert wird. 
+Als Solltemperatur sollte eine Temperatur gewählt werden, die recht mittig im späteren Betriebstemperaturbereich liegt. Des Weiteren sollte das Sportgerät bereits gezündet worden sein, es sollte aber noch nicht auf Solltemperatur sein. Bei einem Holzkohlegrill sollte die Glut aber soweit ausgebildet sein, dass sie einen Eingriff des Lüfters auch aushält. Ist soweit alles vorbereitet kann der Autotune-Prozess gestartet werden. 
 
 HINWEIS: Die berechneten Werte sollten immer kritisch hinterfragt werden, der Autotune reagiert auf alle Störungen während des Prozesses, sodass natürlich auch Fehlberechnungen möglich sind.
