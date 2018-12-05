@@ -2,7 +2,7 @@ Mit dem **Nano Cloud Service** kannst du deine Grill-Temperaturen auch unterwegs
 
 Die Verwendung des Cloud Services ist kostenlos.
 
-Die Aktivierung des Nano Cloud Services erfolgt über das Setzen der Checkbox im Feld "Nano Cloud" im Reiter "IoT". Wie oft deine Temperaturdaten an den Cloud Service geschickt werden, kannst du bequem über den Sendeintervall einstellen. Nachdem du den Cloud Service das erste mal aktiviert hast, solltest du die Einstellungen zu erst speichern. Danach kannst du über den angezeigten Link zu deinen gespeicherten Daten gelangen. Ruft ihr den Zugangs-Link direkt nach der Aktivierung der Nano Cloud auf, werdet ihr im Graphen noch nicht viel sehen, weil ja noch keine bzw. nur wenige Daten gesendet wurden.
+Die Aktivierung des Nano Cloud Services erfolgt über das Setzen der Checkbox im Feld "Nano Cloud" im Reiter "IoT". Wie oft deine Temperaturdaten an den Cloud Service geschickt werden, kannst du bequem über das Sendeintervall einstellen. Nachdem du den Cloud Service das Erste mal aktiviert hast, solltest du die Einstellungen zuerst speichern. Danach kannst du über den angezeigten Link zu deinen gespeicherten Daten gelangen. Ruft ihr den Zugangs-Link direkt nach der Aktivierung der Nano Cloud auf, werdet ihr im Graphen noch nicht viel sehen, weil ja noch keine bzw. nur wenige Daten gesendet wurden.
 
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Web%20GUI/Nano%20Cloud.png" alt="Einstellungen Nano Cloud" width="700">
 <br><br/>
@@ -16,9 +16,9 @@ Wie sieht die Nano Cloud aus? Zu sehen ist die Startseite des normalen Webinterf
 
 Dargestellt werden neben den gespeicherten Temperaturwerten auch die Pitmasteraktivitäten. Über die im Titel dargestellte Legende können einzelne Kanäle ausgeblendet werden.
 
-Für die Aufzeichnung eines neuen Temperaturverlaufs einfach einen neuen Token im erzeugen und ab sofort den neuen Token-Link für die Cloud nutzen.
+Für die Aufzeichnung eines neuen Temperaturverlaufs einfach einen neuen Token erzeugen und ab sofort den neuen Token-Link für die Cloud nutzen.
 
 Vorteile des Nano Cloud Services:
 * Mit Hilfe der Nano Cloud ist es möglich die aktuellen Temperaturen auf einen Blick einzusehen und Temperaturverläufe aller Kanäle und die Pitmasteraktivitäten gebündelt in einem Graphen zu beobachten, auch außerhalb des eigenen WLAN-Netzes. Bisher ging das nur mittels der Einbindung des ThingSpeak-Dienstes. Allerdings können in ThingSpeak immer nur einzelne Temperaturkurven angezeigt werden. 
-* Eine Portweiterleitung, ein VPN-Zugang oder spezielle Zugangsdaten zur Nano Cloud werden nicht benötigt. Eure Temperaturdaten werden durch den individuellen Token, der nur euch bekannt ist, geschützt. Solltet ihr eure Temperaturkurven einmal mit jemanden teilen wollen z.B. eurem Nachbarn, so könnt ihr ihm einfach den Link weiterleiten und schon kann er nachsehen, wann genau er zum Essen rüber kommen soll. Soll die nächste Grillsession ohne euren Nachbarn stattfinden so generiert ihr euch einfach einen neuen Token (mit dem blauen Button). Der Zugangs-Link ändert sich und alle ab sofort gesendeten Daten sind nur noch unter dem neuen Link einsehbar. 
+* Eine Portweiterleitung, ein VPN-Zugang oder spezielle Zugangsdaten zur Nano Cloud werden nicht benötigt. Eure Temperaturdaten werden durch den individuellen Token, der nur euch bekannt ist, geschützt. Solltet ihr eure Temperaturkurven einmal mit jemandem teilen wollen z.B. eurem Nachbarn, so könnt ihr ihm einfach den Link weiterleiten und schon kann er nachsehen, wann genau er zum Essen rüber kommen soll. Soll die nächste Grillsession ohne euren Nachbarn stattfinden so generiert ihr euch einfach einen neuen Token (mit dem blauen Button). Der Zugangs-Link ändert sich und alle ab sofort gesendeten Daten sind nur noch unter dem neuen Link einsehbar. 
 * Die Nano Cloud speichert die übermittelten Temperaturdaten für 24 Stunden, danach werden sie gelöscht.  
