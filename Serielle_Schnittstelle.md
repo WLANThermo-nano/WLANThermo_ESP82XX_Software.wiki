@@ -25,6 +25,9 @@ Werden diese Optionen im Bereich Terminal angewählt, kann man Befehle im Termin
 
 Mit dem Button „Open“ kann man jetzt die Verbindung mit der Nano-Platine aufbaut werden. Es öffnet sich automatisch ein Terminalfenster. Wenn die serielle Verbindung steht, kann man diese testen indem man den Befehl _help_ übermittelt. Wenn die Nano-Platine antworte ist die Verbindung erfolgreich aufgebaut.
 
+**Problembehandlung:**
+Manchmal stellt sich Putty quer und überträgt den eingegeben Befehl nicht richtig (ohne LF). In diesem Fall wird der per ENTER abgeschickte Befehl einfach nur im Monitor wiederholt. Wenn das so ist, dann führe nach der Übergabe des Befehls mit ENTER noch ein STRG + J (also beide Tasten gleichzeitig drücken) und danach nochmal ein ENTER aus. Dann sollte Putty den Befehl richtig abschicken und ihr eine Antwort vom ESP bekommen. Die Übergabe von STRG + J setzt das richtige Ende an den Befehl, muss dann aber bei jeder Übergabe neu ausgeführt werden. Alternativ kann man Putty auch zu Beginn einer Session entsprechend konfigurieren. In dem Fall dürfen die beiden Haken bei "Force on" aber nicht gesetzt werden. Nachdem der Monitor geöffnet wurde gebt ihr folgende Tastenfolge ein: ESC [ 2 0 h und bestätigt mit ENTER. Danach könnt ihr die Befehle ganz normal übertragen.
+
 ### Mac
 An einem Mac kann zum Aufbau eines Seriellen Monitors auch ein Terminal und der Befehl "screen" genutzt werden. Zuvor sollte mittels
 
