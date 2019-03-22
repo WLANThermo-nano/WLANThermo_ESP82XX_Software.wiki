@@ -1,5 +1,7 @@
 ### Schritt 2: Vorbereitung zum Flashen des FTDI Device mittels FT PROG
 
+IN BEARBEITUNG: Beim Nano V1+ ist dieser Teil nicht mehr notwendig.
+
 Das Programm **FT Prog** kann hier runtergeladen werden: [FT_PROG](http://www.ftdichip.com/Support/Utilities.htm#FT_PROG)
 
 Empfohlene Vorgehensweise:
