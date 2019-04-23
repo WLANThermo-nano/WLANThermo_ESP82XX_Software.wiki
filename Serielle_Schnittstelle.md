@@ -1,4 +1,4 @@
-Um eine serielle Verbindung zur Nano-Platine kann entweder der in der Arduino IDE verbaute Serielle Monitor oder z.B. das externe Programm PUTTY genutzt werden. Für die Verbindung muss in beiden Fällen eine Baudrate von 115200 gewählt werden. An einem Mac kann auch der Befehl "screen" in einem Terminal genutzt werden (Anleitung am Ende dieser Seite).
+Zur Herstellung einer seriellen Verbindung zur Nano-Platine kann entweder der in der Arduino IDE verbaute Monitor oder z. B. das externe Programm PUTTY genutzt werden. Für die Verbindung muss in beiden Fällen eine Baudrate von 115200 gewählt werden. An einem Mac kann auch der Befehl "screen" in einem Terminal genutzt werden (Anleitung am Ende dieser Seite).
 
 Wenn noch nicht geschehen, wird bei der ersten Verbindung vermutlich der Treiber des auf der Nano verbauten USB-Devices benötigt. Infos dazu findest du [hier](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/USB-Treiber).
 
