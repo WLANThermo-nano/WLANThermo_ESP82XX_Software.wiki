@@ -21,7 +21,7 @@ Bereich Terminal:
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/Putty_3x.jpg" alt="PuttyTerminal" width="500">
 <br><br/>
 
-Werden diese Optionen im Bereich Terminal angewählt, kann man Befehle im Terminalfenster eingeben und der Enter-Taste zur Nano-Platine senden. Welche Befehle zur Verfügung stehen, kann in der Datei c_com.h im Projektordner eingesehen werden.
+Werden diese Optionen im Bereich Terminal angewählt, kann man Befehle im Terminalfenster eingeben und mit der Enter-Taste zur Nano-Platine senden. Welche Befehle zur Verfügung stehen, kann in der Datei c_com.h im Projektordner eingesehen werden.
 
 Mit dem Button „Open“ kann man jetzt die Verbindung mit der Nano-Platine aufbaut werden. Es öffnet sich automatisch ein Terminalfenster. Wenn die serielle Verbindung steht, kann man diese testen indem man den Befehl _help_ übermittelt. Wenn die Nano-Platine antworte ist die Verbindung erfolgreich aufgebaut.
 
