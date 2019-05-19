@@ -17,6 +17,7 @@
 * [/setnetwork](#setnetwork)
 * [/setDC](#setDC)
 * [/setadmin](#setadmin)
+* [/setapi](#setapi)
 
 
 **Command requests:**
@@ -325,6 +326,25 @@
 >Remarks: For Request Authentication use old password.
 >
 >Example: 
+
+[up](#HTTP)
+***
+
+### POST  /setapi  <a name="setapi"></a>
+
+>Description: Change API settings (Server-URLs, Update informations, Connection states).
+>
+>Request Authentication: yes 
+>
+>Arguments (in the POST request body): JSON API object
+>
+>Return value: _(text/plain)_ true/false 
+>
+>Remarks:
+>
+>Example: 
+
+`{"url":{{"api":{"host":"xxx","page":"/"},{"cloud":{"host":"xxx","page":"/"},...},"update":{"available":true,...},... }`
 
 [up](#HTTP)
 ***
