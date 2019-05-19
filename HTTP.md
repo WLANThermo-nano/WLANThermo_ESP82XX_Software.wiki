@@ -30,6 +30,7 @@
 * /checkupdate
 * /updatestatus
 * /update
+* [/url.json](#urljson)
 
 ***
 
@@ -360,4 +361,16 @@
 >Return value: true/false 
 
 [up](#HTTP)
+***
 
+### POST  /url.json <a name="urljson"></a>
+
+>Description: Shows API Server URLs.
+>
+>Request Authentication: no 
+>
+>Arguments: no
+>
+>Return value: API Server URLs JSON Object. 
+
+[up](#HTTP)
