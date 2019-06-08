@@ -45,7 +45,7 @@ _sudo python esptool.py --baud 115200 --port /dev/tty.usbserial-XXX write_flash 
 
 Bitte entsprechend den COM-Port anpassen und die Bezeichnung der aktuellen Dateien. Der Befehl kann dann z.B. so aussehen:
 
-_sudo python esptool.py --baud 115200 --port /dev/tty.usbserial-DN2J34B0 write_flash -fm dout 0x00000 nano_v0.9.10.bin 0xCB000 spiffs_v0.9.10.bin_
+_sudo python esptool.py --baud 115200 --port /dev/tty.usbserial-DN2J34B0 write_flash -fm dout 0x00000 nano_v1.0.6.bin 0xCB000 spiffs_v1.0.6.bin_
 
 Nach dem Aufruf der Funktion sollte im Terminal ein Upload der Firmware mit Fortschrittsanzeige zu erkennen sein.
 
