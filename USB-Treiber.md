@@ -13,6 +13,10 @@ Manuelle Installation des benötigten USB Treibers:
  (empfohlen wird die „setup executable“ Version zu nutzen).
 * Nachdem die Datei heruntergeladen und entpackt wurde, kann durch einen Doppelklick auf die .exe-Datei die Installation gestartet werden. Danach bitte den Anweisungen am Bildschirm folgen. Der Vorgang kann einige Zeit dauern.
 
+**CH340C:**
+Ab Dezember 2019 kommt anstelle des FTDI USB-Interface ein CH340C zum Einsatz. Eine Anleitung zur Installation des Treibers ist hier zu finden: [Link](https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/all#windows-710)
+
+
 Wenn die Installation abgeschlossen ist, sollte der Gerätemanager so aussehen:
 
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/FT23x%20USB_2ax.JPG" alt="Gerätemanager" width="300">
@@ -23,5 +27,3 @@ Wenn die Installation abgeschlossen ist, sollte der Gerätemanager so aussehen:
 Vorausgesetzt die Nano-Platine ist mit dem PC über ein entsprechendes USB Kabel verbunden und die Treiber sind installiert, findet man im Gerätemanager unter dem Punkt _Anschlüsse (COM & LPT)_ den Virtuellen Seriellen Port der für die weiteren Schritte benötigt wird.
 
 Im Beispiel ist das COM6, was sich aber je nach System unterscheidet.
-
-Weiter geht es mit der [Vorbereitung zum Flashen des FTDI Device mittels FT Prog](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/FT_Prog).
