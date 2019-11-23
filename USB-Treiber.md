@@ -1,6 +1,9 @@
 ### Schritt 1: Installation des USB Treibers
 
-Beim Verbinden der Nano-Platine mit einem PC wird das Gerät erkannt und es muss der USB Treiber installiert werden. Die Erkennung des Device und die automatische Installation kann etwas dauern, also bitte etwas warten bis alles abgeschlossen ist. Sollte das System den Treiber nicht automatisch finden bzw. installieren, muss die Treiberinstallation manuell erfolgen. In diesem Fall erscheint im Gerätemanager folgende Darstellung.
+Beim Verbinden der Nano-Platine mit einem PC wird das Gerät erkannt und es muss der USB Treiber installiert werden. Die Erkennung des Device und die automatische Installation kann etwas dauern, also bitte etwas warten bis alles abgeschlossen ist. Sollte das System den Treiber nicht automatisch finden bzw. installieren, muss die Treiberinstallation manuell erfolgen. Je nach Modell wird entweder der Treiber für den FTDI FT232 oder den CH340C benötigt.
+
+**FTDI FT232:**
+In diesem Fall erscheint im Gerätemanager folgende Darstellung.
 
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/FT23x%20USB_1x.jpg" alt="Gerätemanager" width="300">
 <br><br/>
