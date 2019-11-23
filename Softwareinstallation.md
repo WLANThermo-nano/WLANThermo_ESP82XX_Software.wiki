@@ -6,7 +6,7 @@ Im Folgenden werden die Schritte zur Installation der Software auf eine neue gel
 1. [Verbindung zum ESP testen](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/AT-Test)
 1. Installation der Firmware mittels [esptool](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/esptool)
 
-Bei der Installation der Firmware mittels esptool können direkt die BIN-Dateien eines Release auf das Nano geladen werden. Ein Kompilieren des Codes ist nicht notwendig. Dafür können keine Änderungen am Code vorgenommen werden.
+Bei der Installation der Firmware mittels esptool können direkt die BIN-Dateien eines Release auf das Nano geladen werden. Ein Kompilieren des Codes ist nicht notwendig. Dafür können keine Änderungen am Code vorgenommen werden. Wer Änderungen am Code vornehmen möchte, kann diese mittels Installation über [Arduino IDE](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Arduino_IDE) oder Platformio (noch im Aufbau) tun.
 
 
 
