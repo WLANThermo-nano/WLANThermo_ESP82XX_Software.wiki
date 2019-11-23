@@ -2,6 +2,8 @@ IN BEARBEITUNG!!!
 
 Der WLANThermo-Tradition folgend, handelt es sich beim WLANThermo Nano (im Foto links) ebenfalls um ein Open-Soure-Produkt, welches für den Selbstbau konzipiert wurde. Auch wenn es äußerlich seinem großen Bruder (das WLANThermo Mini, im Foto rechts) sehr ähnelt, so schlägt im Inneren der Nano ein ungleiches Herz. Anders als die bisherigen WLAN Thermometer basiert es auf einem ESP8285/ESP6288-Chip, anstelle eines Raspberry Pi. Das WLANThermo Nano wurde nicht dafür konzipiert die bisherigen Systeme zu ersetzen, vielmehr soll es das WLANThermo-Portfolio durch seine geringe Größe und einem energieautonomen Betrieb wertvoll erweitern.
 
+Unser WLANThermo Nano gibt es seit Frühjahr 2019 in der neuen Hardwareversion V1+. Damit wird die vorherige Hardwareversion V1 abgelöst (Frühjahr 2017 bis Frühjahr 2019). Das Nano V1+ verfügt in der PRO-Version über einen integrierten 12V-Pitmaster, was den direkten Anschluss eines 12V-Lüfters ermöglicht. Die Pitmaster-Erweiterung "Cuboid" vom V1 wird beim V1+ also nicht mehr benötigt. Zudem kann das Nano V1+ auch als LITE-Version komplett ohne Pitmaster aufgebaut werden.
+
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/NanoMini.JPG" alt="Nano" width="700">
 <br><br/>
 
@@ -25,33 +27,34 @@ Der WLANThermo-Tradition folgend, handelt es sich beim WLANThermo Nano (im Foto 
 * für den 3D-Druck konzipiertes zweiteiliges Wechselgehäuse mit integrierten Magneten für einen stabilen Halt auf allen magnetischen Unterlagen
 * minimale Größe: 60 x 60 x 20 mm
 
+Schema des WLANThermo Nano V1 (muss noch durch eine Abbildung vom V1+ ersetzt werden)
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/Schema.png" alt="Schema" width="900">
 <br><br/>
 
 **Gerber Dateien** (Platinendicke: 0,8 mm):
-[Link](https://github.com/WLANThermo-nano/WLANThermo_nano_Hardware/tree/master/nano%20v1/gerber)
+[Link](https://github.com/WLANThermo-nano/WLANThermo_nano_Hardware/tree/master/nano%20v1%2B/gerber)
 
 **BOM**:
-[Link](https://github.com/WLANThermo-nano/WLANThermo_nano_Hardware/tree/master/nano%20v1/bom)
+[Link](https://github.com/WLANThermo-nano/WLANThermo_nano_Hardware/tree/master/nano%20v1%2B/bom)
 
 **Gehäuse zum selber drucken**:
-[gesteckt](https://www.thingiverse.com/thing:2375923)
-[geschraubt](https://www.thingiverse.com/thing:2581945)
+[LITE](https://www.thingiverse.com/thing:3522065)
+[PRO](https://www.thingiverse.com/thing:3522027)
 
-**Verkaufsportal** WLAN Thermometer Nano (Platinen und Bauteil-Kit):
-[Link](https://www.grillsportverein.de/forum/threads/verkaufsportal-wlan-thermometer-nano.280490/)
+**Bezugsquelle** WLAN Thermometer Nano (Platine / Bauteil-Kit / Bausatz):
+[Link](https://wlanthermo.de/threads/bezugsquellen.109/)
 
 **Temperaturfühler**:
-Empfehlung: 100K (grauer Stecker, Einstellung "iGrill2", auch Doppelfühler) oder 1000K (schwarzer Stecker, Einstellung "Maverick") NTC-Fühler von [wlanthermostuff.de](www.wlanthermostuff.de).
-Es funktionieren aber auch super original NTC-Fühler von: Maverick, Fantast (alt und neu), Perfektion, iGrill, ODC, Weber6743, ET-73 und 100K6A1B.
-PT100- und PT1000-Fühler funktionieren nicht in der Grundausstattung. PT100 sind aufgrund des hohen Messstroms für den Akkubetrieb zudem nicht sinnvoll. Hinweis: PT100 ist nicht das selbe wie NTC 100K, hierbei handelt es sich um komplett unterschiedliche Fühlertypen. Die 100 bei PT100 steht zudem für 100 Ohm und beim NTC 100K für 100 kOhm. Das gleiche gilt für PT1000 und NTC 1000K.
+Das WLANThermo Nano funktioniert mit NTC-Fühlern verschiedener Hersteller, darunter: Maverick, Fantast (alt und neu), Perfektion, iGrill, Weber, Grilleye und Inkbird. Des Weiteren gibt es auch im Projekt eigene Temperaturfühler, siehe hierzu auch [Link](https://wlanthermo.de/threads/temperaturf%C3%BChler-faq-alles-was-man-wissen-muss.364/).
+PT100- und PT1000-Fühler können beim Nano nicht eingesetzt werden. Hinweis: PT100 ist nicht das selbe wie NTC 100K, hierbei handelt es sich um komplett unterschiedliche Fühlertypen. Die 100 bei PT100 steht zudem für 100 Ohm und beim NTC 100K für 100 kOhm. Das gleiche gilt für PT1000 und NTC 1000K.
 
 **Zusammenbauvarianten für Selbstbauer**: [Link](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Zusammenbau)
 
 **Pitmaster**:
-Mit dem Pitmaster des WLANThermo Nano können 3 verschieden Aktortypen angesteuert werden: SSR, 12V-Lüfter oder Servo (Servo ab Firmwareversion v1.0.0). Der Anschluss der Aktortypen erfolgt je nach Modell unterschiedlich. Beim Nano v1+ PRO kann ein SSR oder ein 12V-Lüfter direkt ans Nano angeschlossen werden. Die Stromversorgung des Aktors erfolgt über die Stromversorgungsbuchse des Nano. Beim Nano v1 kann nur das SSR direkt angeschlossen werden. Der Anschluss eines 12V-Lüfters oder eines Servos erfordert die Verwendung der Plug-und-Play Erweiterung "Cuboid". 
+Mit dem Pitmaster des WLANThermo Nano können 3 verschieden Aktortypen angesteuert werden: SSR (Relais), 12V-Lüfter oder Servo (Servo ab Firmwareversion v1.0.0). Der Anschluss der Aktortypen erfolgt je nach Modell unterschiedlich. Beim Nano V1+ PRO kann ein SSR oder ein 12V-Lüfter direkt ans Nano angeschlossen und über die Stromversorgung des Nano betrieben werden. Mittels entsprechender 3-Pol-Pitmasterbuchse besteht zudem auch die Möglichkeit einen Servo mit dem V1+ anzusteuern. Die LITE-Version vom V1+ verfügt über keinen Pitmaster.
+Beim Nano V1 kann nur das SSR direkt angeschlossen werden. Der Anschluss eines 12V-Lüfters oder eines Servos erfordert die Verwendung der Plug-und-Play Erweiterung "Cuboid". 
 
-Die folgende Übersicht zeigt den Anschlussplan für das WLANThermo Nano v1:
+Die folgende Übersicht zeigt den Anschlussplan für das WLANThermo Nano V1 (eine Übersicht für das V1+ folgt noch):
 
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20Anleitung/Pitmaster-Uebersicht.jpg" alt="Pitmaster Uebersicht v1" width="700">
 <br><br/>
