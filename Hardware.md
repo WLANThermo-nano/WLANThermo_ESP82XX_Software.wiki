@@ -41,7 +41,7 @@ Schema des WLANThermo Nano V1 (muss noch durch eine Abbildung vom V1+ ersetzt we
 [LITE](https://www.thingiverse.com/thing:3522065)
 [PRO](https://www.thingiverse.com/thing:3522027)
 
-**Bezugsquelle** WLAN Thermometer Nano (Platine / Bauteil-Kit / Bausatz):
+**Bezugsquelle** (Platine / Bauteil-Kit / Bausatz):
 [Link](https://wlanthermo.de/threads/bezugsquellen.109/)
 
 **Temperaturfühler**:
