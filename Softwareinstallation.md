@@ -2,7 +2,7 @@
 
 Im Folgenden werden die Schritte zur Installation der Software auf eine neue gelötete Nano-Platine aufgeführt.
 1. [Installation des USB-Treibers](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/USB-Treiber)
-1. [Vorbereitung zum Flashen des FTDI Device mittels FT Prog](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/FT_Prog)(nur bei Platinen bis Dezember 2019 notwendig)
+1. [Vorbereitung zum Flashen des FTDI Device mittels FT Prog](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/FT_Prog)
 1. [Verbindung zum ESP testen](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/AT-Test)
 1. Installation der Firmware mittels [Arduino IDE](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Arduino_IDE) oder mittels [esptool](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/esptool)
 
