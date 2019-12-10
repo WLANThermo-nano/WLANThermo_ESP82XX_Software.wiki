@@ -7,7 +7,7 @@ Ein Terminal öffnen und durch folgenden Befehl prüfen, ob Python installiert i
 
 _python_
 
-Nach der Eingabe des Befehls sollte eine Angabe zur Version erscheinen. Falls Python nicht vorhanden ist, die letzte Version von [Python 2.7](https://www.python.org/downloads/) installieren.
+Nach der Eingabe des Befehls sollte eine Angabe zur Version erscheinen. Falls Python nicht vorhanden ist, die letzte Version von [Python 3.x](https://www.python.org/downloads/) installieren.
 
 <br><br/>
 **Punkt 2: esptool installieren**
