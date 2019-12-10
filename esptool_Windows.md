@@ -3,12 +3,12 @@
 <br><br/>
 **Punkt 1: Python installieren**
 
-Falls nicht schon vorhanden, die letzte Version von [Python 3.x](https://www.python.org/downloads/) installieren.
+Falls nicht schon vorhanden, die letzte Version von [Python 3.x](https://www.python.org/downloads/) installieren. Unbedingt darauf achten, dass die Dateipfade in den Windows Einstellungen abgelegt werden.
 
 <br><br/>
 **Punkt 2: esptool installieren**
 
-Einen Ordner „Nano“ im Ordner „Downloads“ erstellen. Danach ein Terminal öffnen (Eingabeaufforderung) und in den Ordner "Nano" wechseln:
+Einen Ordner „Nano“ im Ordner „Downloads“ erstellen. Danach ein Terminal öffnen (Eingabeaufforderung MIT ADMIN-ZUGANG) und in den Ordner "Nano" wechseln:
 
 _cd Downloads\Nano_
 
