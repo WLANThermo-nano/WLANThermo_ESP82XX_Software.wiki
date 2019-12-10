@@ -37,7 +37,7 @@ Nano per USB-Kabel mit dem Mac verbinden und COM-Port des USB-Anschlusses ausles
 
 _ls /dev/tty.*_
 
-**Hinweis:** Voraussetzung dafür ist, dass der USB-Treiber schon installiert wurde ([Schritt 1](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/USB-Treiber)) und der FTDI bereits geflashed wurden ([Schritt 2](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/FT_Prog)). Zudem sollte vor dem ersten Flashen des ESP der [AT-Test](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/AT-Test) in einem Seriellen Monitor überprüft werden, um sicherzustellen, dass eine Verbindung zum ESP besteht.
+**Hinweis:** Voraussetzung dafür ist, dass der USB-Treiber schon installiert wurde ([Schritt 1](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/USB-Treiber)). Zudem sollte vor dem ersten Flashen des ESP der [AT-Test](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/AT-Test) in einem Seriellen Monitor überprüft werden, um sicherzustellen, dass eine Verbindung zum ESP besteht.
 
 Wenn alles bereit ist, kann die Firmware mit folgendem Terminal-Befehl installiert werden:
 
