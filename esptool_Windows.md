@@ -3,7 +3,7 @@
 <br><br/>
 **Punkt 1: Python installieren**
 
-Falls nicht schon vorhanden, die letzte Version von [Python 2.7](https://www.python.org/downloads/) installieren.
+Falls nicht schon vorhanden, die letzte Version von [Python 3.x](https://www.python.org/downloads/) installieren.
 
 <br><br/>
 **Punkt 2: esptool installieren**
