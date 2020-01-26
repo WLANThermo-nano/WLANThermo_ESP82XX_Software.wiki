@@ -38,17 +38,17 @@ Empfohlene Vorgehensweise:
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20FTProg/porta%20virtual%20driver.JPG" alt="VirtualComPort" width="500">
 <br><br/>
 
-* (NUR bei FT231) Im Bereich _Battery Charge Detect_ folgendes einstellen:
+* Im Bereich _Battery Charge Detect_ folgendes einstellen:
 
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20FTProg/Battery%20charge%20%20detect.JPG" alt="ChargeDetect" width="500">
 <br><br/>
 
-* (NUR bei FT231) Im Bereich _Invert RS232 Signals_ darf kein Haken gesetzt sein:
+* Im Bereich _Invert RS232 Signals_ darf kein Haken gesetzt sein:
 
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20FTProg/invert%20rs232.JPG" alt="InvertRS232Signals" width="500">
 <br><br/>
 
-* (NUR bei FT231) Im Bereich _CBUS Signals_ muss folgendes eingestellt werden:
+* Im Bereich _CBUS Signals_ muss folgendes eingestellt werden:
 
 <img src="https://github.com/WLANThermo-nano/WLANThermo_nano_Manual/blob/master/Pictures/Bilder%20f%C3%BCr%20FTProg/cbus.JPG" alt="CBUS" width="500">
 <br><br/>
