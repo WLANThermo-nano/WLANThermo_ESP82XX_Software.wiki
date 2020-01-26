@@ -64,5 +64,3 @@ Wenn der Vorgang abgeschlossen ist, sollte das Programm **FT Prog** beendet und 
 **Achtung**
 Erst nachdem das Device wieder an den USB Port angeschlossen und neu gestartet wurde, sind die Änderungen wirksam.
 Da das Device neu konfiguriert wurde kann es sein, dass auch ein neuer USB Treiber installiert werden muss. Dieses kann im Gerätemanager überprüft werden (siehe Schritt 1). Des Weiteren kann dem Device nach der neuen Treiber Installation auch ein anderer COM Port zugewiesen worden sein.
-
-Weiter geht es mit der [Installation der Software mittels Arduino IDE](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Arduino_IDE).
