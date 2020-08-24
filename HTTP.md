@@ -42,10 +42,11 @@
 >
 >**system**: _(JSON object)_
 >+ time: _(long)_ current unix timestamp
+>+ unit: _(char)_ temperature unit  "C" = Celsius or "F" = Fahrenheit
 >+ soc: _(int)_ state of charge in %
 >+ charge: _(boolean)_ battery charging off/on
 >+ rssi: _(int)_ wifi strength in dBm
->+ unit: _(char)_ temperature unit  "C" = Celsius or "F" = Fahrenheit
+>+ online: _(int)_ cloud status (0 = not connected, 1 = standby, 2 = connected)
 >
 >**channel**: _(JSON array with nested JSON channel objects for each channel)_ <a name="channel"></a>
 >+ number: _(int)_ channel id
@@ -54,22 +55,24 @@
 >+ temp: _(float)_ current temperature
 >+ min: _(float)_ minimum temperature alarm 
 >+ max: _(float)_ maximum temperature alarm
->+ alarm: _(boolean)_ channel alarm disabled/enabled
+>+ alarm: _(int)_ channel alarm configuration (0 = off, 1 = push, 2 = buzzer, 3 = push + buzzer)
 >+ color: _(String)_ channel color in hexadecimal
 >
->**pitmaster**: _(JSON array with nested JSON pitmaster objects)_ <a name="pitmaster"></a>
->+ id: _(int)_ pitmaster id
->+ channel: _(int)_ channel number, matching possible channels in /data [JSON channel array](#channel)
->+ pid: _(int)_ pid profile id, matching profile in /settings [JSON pid array](#pid) 
->+ value: _(int)_ pitmaster value in %
->+ set: _(float)_ set temperature
->+ typ: _(String)_ pitmaster state can be "off" / "manual" / "auto" / "autotune"
+>**pitmaster**: _(JSON object)_ <a name="pitmaster"></a>
+>+ type: _(JSON array with Strings)_ available pitmaster states ("off" / "manual" / "auto") <a name="pitmastertyp"></a>
+>+ pm: _(JSON array with nested JSON pitmaster objects)_ <a name="pm"></a>
+>>+ id: _(int)_ pitmaster id
+>>+ channel: _(int)_ channel number, matching possible channels in /data [JSON channel array](#channel)
+>>+ pid: _(int)_ pid profile id, matching profile in /settings [JSON pid array](#pid) 
+>>+ value: _(int)_ pitmaster value in % (only writeable in pitmaster state "manual")
+>>+ set: _(float)_ set temperature (only writeable in pitmaster state = "auto")
+>>+ typ: _(String)_ pitmaster state, matching possible [states](#pitmastertyp)
+>>+ set_color: _(String)_ set value color in hexadecimal
+>>+ value_color: _(String)_ pitmaster value color in hexadecimal
 >
 >Example: 
 
-`{"system":{"time":"1508849803","soc":43,"charge":false,"rssi":-62,"unit":"C"},
-"channel":[{"number":1,"name":"Kanal 1","typ":8,"temp":19.90,"min":10.00,"max":25.00,"alarm":false,"color":"#0C4C88"},{"number":2,"name":"Kanal 2","typ":0,"temp":999.00,"min":10.00,"max":35.00,"alarm":false,"color":"#22B14C"}],
-"pitmaster":[{"id":0,"channel":1,"pid":0,"value":0,"set":20.80,"typ":"off"}]}`
+`{"system":{"time":"1598290195","unit":"C","soc":18,"charge":false,"rssi":31,"online":0},"channel":[{"number":1,"name":"Kanal 1","typ":0,"temp":999.00,"min":10.00,"max":35.00,"alarm":0,"color":"#0C4C88"},{"number":2,"name":"Kanal 2","typ":0,"temp":999.00,"min":10.00,"max":35.00,"alarm":0,"color":"#22B14C"}],"pitmaster":{"type":["off","manual","auto"],"pm":[{"id":0,"channel":1,"pid":0,"value":0,"set":50.00,"typ":"off","set_color":"#ff0000","value_color":"#000000"}]}}`
 
 [up](#HTTP)
 ***
@@ -80,14 +83,20 @@
 >
 >Return value: JSON object with nested objects/arrays **system**, **sensors**, **pid**, **aktor**, **iot**, **hardware** and **notification**.
 >
+>**device**: _(JSON object)_
+>+ device: _(String)_ device description ("nano", "mini", "link")
+>+ serial: _(String)_ serial number (unique for a one device)
+>+ hw_version: _(String)_ hardware version of device, matching Strings in /settings [JSON hardware array](#hardware)
+>+ sw_version: _(String)_ software version of device
+>+ api_version: _(String)_ api version
+>+ language: _(String)_ system language
+>
 >**system**:
 >+ time: _(long)_ current unix timestamp
+>+ unit: _(char)_ temperature unit "C" = Celsius or "F" = Fahrenheit
 >+ ap: _(String)_ AP name
 >+ host: _(String)_ host name
 >+ language: _(String)_ system language
->+ unit: _(char)_ temperature unit "C" = Celsius or "F" = Fahrenheit
->+ hwalarm: _(boolean)_ hardware alarm disabled/enabled
->+ fastmode: _(boolean)_ hide OFF-channels on OLED disabled/enabled
 >+ version: _(String)_ current firmware version
 >+ getupdate: _(String)_ firmware update version, "false" if no update available 
 >+ autoupd: _(boolean)_ autosearch for updates disabled/enabled
@@ -102,43 +111,42 @@
 >+ Kp: _(float)_ proportional factor
 >+ Ki: _(float)_ integral factor
 >+ Kd: _(float)_ differential factor
->+ Kp_a: _(float)_
->+ Ki_a: _(float)_
->+ Kd_a: _(float)_
 >+ DCmmin: _(int)_
 >+ DCmmax: _(int)_
+>+ opl: _(boolean)_ open lid detection enable/disable
+>+ tune: _(boolean)_ autotune process enable/disable **(currently not in use)**
+>+ jp: _(int)_ jump power value [10-100]
 >
 >**aktor**: _(JSON array with Strings)_ <a name="aktor"></a>
 >
 >**iot**: _(JSON object)_
->+ TSwrite: _(String)_
->+ TShttp: _(String)_
->+ TSuser: _(String)_
->+ TSchID: _(String)_
->+ TSshow8:  _(boolean)_
->+ TSint: _(int)_
->+ TSon: _(boolean):
->+ PMQhost: _(String)_
->+ PMQport: 
->+ PMQuser: _(String)_
->+ PMQpass: _(String)_
->+ PMQqos: _(int)_
->+ PMQon: _(boolean)_
->+ PMQint: _(int)_
->+ TGon: _(boolean)_
->+ TGtoken: _(String)_
->+ TGid: _(String)_
->+ CLon: _(boolean)_
->+ CLtoken: _(String)_
->+ CLint: _(int)_
+>+ PMQhost: _(String)_ MQTT host name
+>+ PMQport: _(int)_ MQTT port
+>+ PMQuser: _(String)_ MQTT user name
+>+ PMQpass: _(String)_ MQTT password
+>+ PMQqos: _(int)_ MQTT QoS
+>+ PMQon: _(boolean)_ MQTT enable/disable
+>+ PMQint: _(int)_ MQTT send interval
+>+ CLon: _(boolean)_ Cloud enable/disable
+>+ CLtoken: _(String)_ Cloud token
+>+ CLint: _(int)_ Cloud send interval
+>+ CLurl: _(String)_ Cloud url
 >
 >**hardware**: _(JSON array with Strings)_ possible hardware versions <a name="hardware"></a>
 >
->**notification**: _(JSON array with Strings)_ possible notification services <a name="notification"></a>
+>**notes**: _(JSON object)_ possible notification services <a name="notification"></a>
+>+ ext: _(JSON object)_ external notification service
+>>+ on: _(int)_ notification status (0 = off, 1 = on, 2 = test message [temporary state])
+>>+ token: _(String)_ notification service token
+>>+ token: _(String)_ notification service id
+>>+ repeat: _(int)_ notification send replay [1-10]
+>>+ service: _(int)_ notification service matching order in [services](#services) 
+>>+ services: _(JSON array)_ possible external notification services <a name="services"></a>
+>
 >
 >Example:
 
-`{"system":{"time":"1509047635","ap":"NANO-AP","host":"NANO-84ce37","language":"de","unit":"C","hwalarm":false,"fastmode":false,"version":"v0.8.8","getupdate":"v0.8.9","autoupd":true,"hwversion":"V1"},"sensors":["Maverick","Fantast-Neu","Fantast","iGrill2","ET-73","Perfektion","5K3A1B","MOUSER47K","100K6A1B","Weber_6743","Santos"],"pid":[{"name":"SSR SousVide","id":0,"aktor":0,"Kp":165.00,"Ki":0.59,"Kd":1000.00,"Kp_a":100.00,"Ki_a":0.08,"Kd_a":5.00,"DCmmin":0,"DCmmax":100},{"name":"TITAN 50x50","id":1,"aktor":1,"Kp":3.80,"Ki":0.01,"Kd":128.00,"Kp_a":6.20,"Ki_a":0.00,"Kd_a":5.00,"DCmmin":25,"DCmmax":100},{"name":"Kamado 50x50","id":2,"aktor":1,"Kp":7.00,"Ki":0.02,"Kd":630.00,"Kp_a":6.20,"Ki_a":0.00,"Kd_a":5.00,"DCmmin":25,"DCmmax":100}],"aktor":["SSR","FAN","SERVO"],"iot":{"TSwrite":"","TShttp":"","TSuser":"","TSchID":"","TSshow8":false,"TSint":30,"TSon":false,"PMQhost":"192.168.2.1","PMQport":1883,"PMQuser":"","PMQpass":"","PMQqos":0,"PMQon":false,"PMQint":30,"TGon":1,"TGtoken":"","TGid":"","CLon":true,"CLtoken":"84ce370d7a2118d8","CLint":30},"hardware":["V1"],"notification":["telegram","pushover"]}`
+`{"device":{"device":"nano","serial":"c111xx","hw_version":"v2","sw_version":"v1.0.6","api_version":"1","language":"de"},"system":{"time":"1598290329","unit":"C","ap":"NANO-AP","host":"NANO-c111xx","language":"de","version":"v1.0.6","getupdate":"false","autoupd":true,"hwversion":"V1+"},"hardware":["V1","V1+"],"api":{"version":"1"},"sensors":["1000K/Maverick","Fantast-Neu","Fantast","100K/iGrill2","ET-73","Perfektion","50K","Inkbird","100K6A1B","Weber_6743","Santos","5K3A1B"],"pid":[{"name":"SSR SousVide","id":0,"aktor":0,"Kp":104.00,"Ki":0.20,"Kd":0.00,"DCmmin":0.00,"DCmmax":100.00,"opl":0,"tune":0,"jp":100},{"name":"TITAN 50x50","id":1,"aktor":1,"Kp":3.80,"Ki":0.01,"Kd":128.00,"DCmmin":25.00,"DCmmax":100.00,"opl":0,"tune":0,"jp":70},{"name":"Kamado 50x50","id":2,"aktor":1,"Kp":7.00,"Ki":0.02,"Kd":630.00,"DCmmin":25.00,"DCmmax":100.00,"opl":0,"tune":0,"jp":70}],"aktor":["SSR","FAN","SERVO"],"iot":{"PMQhost":"192.168.2.1","PMQport":1883,"PMQuser":"","PMQpass":"","PMQqos":0,"PMQon":false,"PMQint":30,"CLon":true,"CLtoken":"c111xx052e6c438d","CLint":30,"CLurl":"cloud.wlanthermo.de/index.html"},"notes":{"fcm":[],"ext":{"on":0,"token":"","id":"","repeat":1,"service":0,"services":["telegram","pushover"]}}}`
 
 [up](#HTTP)
 ***
@@ -164,10 +172,8 @@
 >**Used keys in JSON system object:**
 >+ ap: _(String: max. 13 character, UTF8)_ AP name
 >+ host: _(String: max. 13 character, UTF8)_ host name
->+ language: _(String: ["DE"])_ system language
+>+ language: _(String: ["de"])_ system language
 >+ unit: _(char: ["C", "F"])_ temperature unit
->+ hwalarm: _(boolean)_ hardware alarm disabled/enabled
->+ fastmode: _(boolean)_ hide OFF-channels on OLED disabled/enabled
 >+ autoupd: _(boolean)_ autosearch for updates disabled/enabled
 >+ hwversion: _(String: [JSON hardware array](#hardware))_ hardware version 
 >
@@ -177,7 +183,7 @@
 >
 >Example:
 
-`{"ap":"NANO-AP","host":"NANO-82e0b3","language":"de","unit":"C","hwalarm":false,"fastmode":false,"autoupd":true,"hwversion":"V1"}`
+`{"ap":"NANO-AP","host":"NANO-82e0b3","language":"de","unit":"C","autoupd":true}`
 
 [up](#HTTP)
 ***
@@ -196,7 +202,7 @@
 >+ typ: _(int:[[JSON sensors array](#probe)])_ probe typ id 
 >+ min: _(float: [-30.0, 999.9])_ minimum temperature alarm 
 >+ max: _(float: [-30.0, 999.9])_ maximum temperature alarm
->+ alarm: _(boolean)_ channel alarm disabled/enabled
+>+ alarm: _(int)_ channel alarm configuration (0 = off, 1 = push, 2 = buzzer, 3 = push + buzzer)
 >+ color: _(String: woher?)_ channel color in hexadecimal
 >
 >Return value: _(text/plain)_ true/false
@@ -205,7 +211,7 @@
 >
 >Example: 
 
-`{"number":1,"name":"Kanal 1","typ":0,"temp":24.50,"min":10.00,"max":35.00,"alarm":false,"color":"#0C4C88"}`
+`{"number":1,"name":"Kanal 1","typ":0,"temp":24.50,"min":10.00,"max":35.00,"alarm":0,"color":"#0C4C88"}`
 
 [up](#HTTP)
 ***
@@ -251,7 +257,7 @@
 >
 >Example: 
 
-`[{"name":"SSR SousVide","id":0,"aktor":0,"Kp":165.00,"Ki":0.59,"Kd":1000.00,"Kp_a":100.00,"Ki_a":0.08,"Kd_a":5.00,"DCmmin":0,"DCmmax":100}]`
+`[{"name":"SSR SousVide","id":0,"aktor":0,"Kp":165.00,"Ki":0.59,"Kd":1000.00,"DCmmin":0,"DCmmax":100,"opl":0,"tune":0,"jp":70.00}]`
 
 [up](#HTTP)
 ***
@@ -270,7 +276,7 @@
 >
 >Example: 
 
-`{"TSwrite":"","TShttp":"","TSuser":"","TSchID":"","TSshow8":false,"TSint":30,"TSon":false,"PMQhost":"192.168.2.1","PMQport":1883,"PMQuser":"","PMQpass":"","PMQqos":0,"PMQon":false,"PMQint":30,"TGon":1,"TGtoken":"","TGid":"","CLon":false,"CLtoken":"84ce370d7a2118d8","CLint":30}`
+`{"PMQhost":"192.168.2.1","PMQport":1883,"PMQuser":"","PMQpass":"","PMQqos":0,"PMQon":false,"PMQint":30,"TGon":1,"TGtoken":"","TGid":"","CLon":false,"CLtoken":"84ce370d7a2118d8","CLint":30}`
 
 [up](#HTTP)
 ***
