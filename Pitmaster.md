@@ -1,5 +1,7 @@
 Die Funktionsvielfalt des Pitmasters deiner Nano ist abhängig von der Hardwareversion und der Firmwareversion. Beachte hierfür bitte die Hinweise im Bereich [Hardware](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/Hardware). 
 
+**WICHTIG: Beim Nano V1+ PRO wird der angeschlossene Aktor nicht über die interen Batterie des Nanos versorgt, es muss für den Betrieb des Pitmasters also eine externe 5V-USB-Quelle mit zum Aktor passendem Ausgangsstrom am Nano angeschlossen sein.**
+
 Der Pitmaster der Nano kennt drei Betriebsmodi:
 
 **off**: sollte klar sein. Der Pitmasterausgang wird auf GND gelegt, angeschlossene Aktoren werden abgeschaltet. Ein gestarteter Autotune wird abgebrochen.
