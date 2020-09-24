@@ -6,7 +6,8 @@ publiziert. Außerdem werden im ausgewählten Intervall die aktuellen Temperatur
 - WLanThermo/"hostname"/status/data -> [/data](https://github.com/WLANThermo-nano/WLANThermo_nano_Software/wiki/HTTP#data)
 gesendet. Das Settings-JSON kann zudem über
 - WLanThermo/"hostname"/get/settings
-abgefragt werden.
+abgefragt werden. Ebenso das Data-JSON über
+- WLanThermo/"hostname"/get/data
 
 Zum Setzen von Daten sind folgende Befehle bisher umgesetzt: 
 
